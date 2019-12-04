@@ -5,6 +5,10 @@
 
 [Previous version history](https://github.com/GEOS-ESM/GEOSldas/blob/master/src/Applications/LDAS_App/doc/README.GEOSldas_history)
 
+***
+
+[Link to Powerpoint Tutorial](https://github.com/GEOS-ESM/GEOSldas/blob/master/src/Applications/LDAS_App/doc/GEOSldas-tutorial.pptx) (A summary/synthesis of the above)
+
 
 
 

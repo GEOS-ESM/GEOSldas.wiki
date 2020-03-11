@@ -4,7 +4,7 @@ This is a mandatory test before a pull request to GEOSldas or GEOSgcm_GridComp r
 Suppose your updates are on two branches: 1) b_geosldas, and 2) b_gcmgridcomp in GEOSldas and GEOSgcm_GridComp repositories, respectively.
 
 ### STEP 1
-add, commit and push all updates in b_gcmgridcomp
+Add, commit and push all updates in b_gcmgridcomp
 
 ### STEP 2
 In addition to your updates in b_geosldas, edit GEOSldas/Externals.cfg and set GEOSgcm_GridComp branch to b_gcmgridcomp (see below 5th line "branch").
@@ -22,3 +22,11 @@ In addition to your updates in b_geosldas, edit GEOSldas/Externals.cfg and set G
 `protocol = git`
 
 `sparse = ../../../../config/GEOSgcm_GridComp_ldas.sparse`
+
+### STEP 3
+Add, commit and push all updates in GEOSldas including the modified GEOSldas/Externals.cfg file to b_geosldas. 
+Build GEOSldas.
+
+### STEP 4
+Go to install/bin and enter the below command:
+./GEOSldas_nightlytest -e `your_email` -g `b_geosldas`

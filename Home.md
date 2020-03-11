@@ -8,4 +8,4 @@
 
 [(4) Previous version history](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
 
-[(5) GEOSldas Tutorial (Download powerpoint file](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
+[(5) GEOSldas Tutorial (Download powerpoint file)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 

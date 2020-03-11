@@ -29,7 +29,7 @@ Add, commit and push all updates in GEOSldas including the modified GEOSldas/Ext
 Build GEOSldas.
 
 ### STEP 4
-Go to install/bin and enter the below command:
+Go to install/bin and enter below command:
 
 ./GEOSldas_nightlytest -e `your_email` -g `b_geosldas`
 

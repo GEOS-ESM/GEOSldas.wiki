@@ -2,7 +2,7 @@
 
 [(1) How to checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
 
-[(2) How to Run GEOSldas Nightly Tests]()
+[(2) How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
 [(3) met forcing and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/blob/master/src/Applications/LDAS_App/doc/README.GEOSldas_metforcing_and_bcs)
 

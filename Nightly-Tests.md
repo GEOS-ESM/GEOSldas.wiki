@@ -1,7 +1,7 @@
 ## How to Run GEOSldas Nightly Tests
 
 This is a mandatory test before a pull request to GEOSldas or GEOSgcm_GridComp repositories.
-Suppose your updates are on two branches: 1) b_geosldas, and 2) b_gcmgridcomp in GEOSldas and GEOSgcm_GridComp repositories, respectively.
+Suppose your updates are on two branches: 1) b_geosldas, and 2) b_gcmgridcomp in GEOSldas and GEOSgcm_GridComp repositories, respectively. If you do not have updates in skip to Step 3 without worrying about GEOSldas/Externals.cfg.
 
 ### STEP 1
 Add, commit and push all updates in b_gcmgridcomp
@@ -30,3 +30,4 @@ Build GEOSldas.
 ### STEP 4
 Go to install/bin and enter the below command:
 ./GEOSldas_nightlytest -e `your_email` -g `b_geosldas`
+

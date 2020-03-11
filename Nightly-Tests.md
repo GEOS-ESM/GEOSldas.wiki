@@ -1,1 +1,24 @@
-hello
+## How to Run GEOSldas Nightly Tests
+
+This is a mandatory test before a pull request to GEOSldas or GEOSgcm_GridComp repositories.
+Suppose your updates are on two branches: 1) b_geosldas, and 2) b_gcmgridcomp in GEOSldas and GEOSgcm_GridComp repositories, respectively.
+
+### STEP 1
+add, commit and push all updates in b_gcmgridcomp
+
+### STEP 2
+In addition to your updates in b_geosldas, edit GEOSldas/Externals.cfg and set GEOSgcm_GridComp branch to b_gcmgridcomp (see below 5th line "branch").
+
+`[GEOSgcm_GridComp]`
+
+`required = True`
+
+`repo_url = git@github.com:GEOS-ESM/GEOSgcm_GridComp.git`
+
+`local_path = ./src/Components/GEOSldas_GridComp/@GEOSgcm_GridComp`
+
+`branch = b_gcmgridcomp`
+
+`protocol = git`
+
+`sparse = ../../../../config/GEOSgcm_GridComp_ldas.sparse`

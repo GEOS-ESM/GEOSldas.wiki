@@ -39,6 +39,9 @@ Perform the following sequence of tests.   If a test fails, do not waste resourc
 4. Run regress script (regress/gcm_regress.j)  
    Verify "success" status from regress job
 
+### GEOSldas : GEOSldas modifications must pass GEOSldas nightly tests
+   Follow the instructions in [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
+
 ## Step 3. Create a PR and check that there are no merge conflicts.
    1. If there are merge conflicts, fix them on the feature branch and repeat step 2.
    2. Push your feature branch to github if you have not already.

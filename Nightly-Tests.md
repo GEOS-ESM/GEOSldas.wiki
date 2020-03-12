@@ -33,3 +33,12 @@ Go to install/bin and enter below command:
 
 ./GEOSldas_nightlytest -e `your_email` -g `b_geosldas`
 
+After completion, the script will email a summary of test results. A typical test summary would look like below. If 'fail' appears for any of the 3 tests, your modifications have failed the test. 
+
+Full Log File: /discover/nobackup/[yourname]/GEOSldas_nightly/logs/LDAS/[date/log.[time]
+
+Runtype    CVS  Build Build Time Model Run/Compare Assim Run/Compare
+-------    ---  ----- ---------- ----------------- -----------------
+conus       --  pass  11 min     pass/pass          -- / --         
+global      --  pass   --        pass/pass         pass/pass       
+globalcs    --  pass   --        pass/pass          -- / --         

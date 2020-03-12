@@ -1,4 +1,4 @@
-# Submitters responsibilities for submitting a PR
+# GEOSldas developer's responsibilities for submitting a PR
 
 ## Step 0. Start by opening an _issue_ (not a _pull request_)
 Assign the issue to the GCM/GEOSldas team leader and only proceed with a PR when the team leader has approved.   It is anticipated that some features will be delayed over significant periods of time while other priorities are addressed in the main development stream.
@@ -27,7 +27,7 @@ Use `git merge`
 If there are conflicts, you need to resolve them and commit. (See ???)
 
 ## Step 2. Verify zero-diff nature
-### GEOSgcm_GridComp : All updates to @GEOSgcm_GridComp must pass AGCM zero-diff tests described below.
+### GEOSgcm_GridComp : All updates to @GEOSgcm_GridComp must pass below AGCM zero-diff tests
 Perform the following sequence of tests.   If a test fails, do not waste resources on subsequent tests until the issue is addressed. For more details on how to run these tests see this page: https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/How-to-Run-GEOS-Zero-Diff-Tests
 
 1. 1-day free run (AMIP) with both baseline and feature executables  
@@ -39,7 +39,7 @@ Perform the following sequence of tests.   If a test fails, do not waste resourc
 4. Run regress script (regress/gcm_regress.j)  
    Verify "success" status from regress job
 
-### GEOSldas : GEOSldas modifications must pass GEOSldas nightly tests
+### GEOSldas : @GEOSldas modifications must pass GEOSldas nightly tests
    Follow the instructions in [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
 ## Step 3. Create a PR and check that there are no merge conflicts.

@@ -35,7 +35,7 @@ Go to install/bin and enter below command:
 
 Upon completion, the script will email a summary of test results to you. A typical test summary would look like below. If 'fail' appears for any of the 3 tests, your modifications have failed the test. 
 
-`Full Log File: /discover/nobackup/[yourname]/GEOSldas_nightly/logs/LDAS/[date/log.[time]`
+`Full Log File: /discover/nobackup/[yourname]/GEOSldas_nightly/logs/LDAS/[date]/log.[time]`
 
 `Runtype    CVS  Build Build Time Model Run/Compare Assim Run/Compare`
 

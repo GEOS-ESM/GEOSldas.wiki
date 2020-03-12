@@ -4,7 +4,7 @@
 
 [(2) Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
-[(3) Zero diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
+[(3) GEOSldas Zero diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
 
 [(4) Metforce and BCs](https://github.com/GEOS-ESM/GEOSldas/wiki/Metforce_BCs)
 

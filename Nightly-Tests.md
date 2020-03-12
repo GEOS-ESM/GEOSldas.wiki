@@ -38,7 +38,9 @@ Upon completion, the script will email a summary of test results to you. A typic
 `Full Log File: /discover/nobackup/[yourname]/GEOSldas_nightly/logs/LDAS/[date/log.[time]`
 
 `Runtype    CVS  Build Build Time Model Run/Compare Assim Run/Compare`
+
 `-------    ---  ----- ---------- ----------------- -----------------`
+
 `conus       --  pass  11 min     pass/pass          -- / -- `        
 `global      --  pass   --        pass/pass         pass/pass`       
 `globalcs    --  pass   --        pass/pass          -- / -- `        

@@ -4,8 +4,10 @@
 
 [(2) How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
-[(3) Meteorological forcings and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/wiki/Metforce_BCs)
+[(3) Zero diff changes]()
 
-[(4) Previous version history](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
+[(4) Meteorological forcings and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/wiki/Metforce_BCs)
 
-[(5) GEOSldas Tutorial (Download powerpoint file)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
+[(5) Previous version history](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
+
+[(6) GEOSldas Tutorial (Download powerpoint file)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 

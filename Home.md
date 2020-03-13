@@ -15,3 +15,7 @@
 * [Change log](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
 
 * [GEOSldas Tutorial (Download Powerpoint File)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
+
+### Links to 'GEOSgcm_GridComp' Wiki
+
+* [Resolving Conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)

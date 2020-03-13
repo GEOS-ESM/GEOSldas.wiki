@@ -1,5 +1,5 @@
 [Home](https://github.com/GEOS-ESM/GEOSldas/wiki)
 
-* [Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-TESTS)
+* [Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-tests)
 
-* [Zero-Diff Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
+* [Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)

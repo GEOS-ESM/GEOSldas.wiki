@@ -4,8 +4,6 @@
 
 * [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
-[(3) GEOSldas Zero diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
-
 ### Links to Documentation Files in GEOSldas "master" Branch
 
 * [Checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
@@ -16,6 +14,6 @@
 
 * [GEOSldas Tutorial (Download Powerpoint File)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
 
-### Links to 'GEOSgcm_GridComp' Wiki
+### Links to GEOSgcm_GridComp Wiki
 
 * [Resolving Conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)

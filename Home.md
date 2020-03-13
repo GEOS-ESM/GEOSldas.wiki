@@ -8,7 +8,7 @@
 
 Note: The following links point to files or pages outside the GEOSldas Wiki.  
 
-### Links to Documentation Files in GEOSldas "master" Branch:
+### Links to Documentation Files in GEOSldas Source Code:
 
 * [Checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
 
@@ -17,6 +17,8 @@ Note: The following links point to files or pages outside the GEOSldas Wiki.
 * [Change log](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
 
 * [GEOSldas Tutorial (Download Powerpoint File)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
+
+Note: The above links point to the GEOSldas "master" branch.  More up-to-date versions may be on the "develop" branch.
 
 ### Links to GEOSgcm_GridComp Wiki:
 

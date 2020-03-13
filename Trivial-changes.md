@@ -6,4 +6,4 @@ Examples of some (potentially) trivial changes:
 * Renaming a file
 * ...
 
-**Note that what is self-evident may vary from person to person!**
+**Note that what is considered self-evident may vary from person to person!**

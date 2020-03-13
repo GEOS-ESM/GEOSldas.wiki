@@ -4,6 +4,10 @@
 
 * [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
+## Useful Links:
+
+Note: The following links point to files or pages outside the GEOSldas Wiki.  
+
 ### Links to Documentation Files in GEOSldas "master" Branch
 
 * [Checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 

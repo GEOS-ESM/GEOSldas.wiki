@@ -1,3 +1,5 @@
+# Content:
+
 * [Protocol for Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests) 
 
 * [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
@@ -6,10 +8,10 @@
 
 ### Links to Documentation Files in GEOSldas "master" Branch
 
-[- Checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
+* [Checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
 
-[- Surface meteorological forcing and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/README.metforcing_and_bcs.md)
+* [Surface meteorological forcing and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/README.metforcing_and_bcs.md)
 
-[- Change log](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
+* [Change log](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
 
-[- GEOSldas Tutorial (Download Powerpoint File)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
+* [GEOSldas Tutorial (Download Powerpoint File)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 

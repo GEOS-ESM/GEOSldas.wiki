@@ -1,9 +1,8 @@
-[Trivial changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes)
+* [Trivial Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes)
 
-[Structural changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Structural-changes)
+* [Structural Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Structural-changes)
 
-[Zero-diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
+* [Zero-Diff Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
+                   
+* [Nonzero-Diff Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Nonzero-diff-changes)
 
-[Nonzero-diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Nonzero-diff-changes)
-
-[Resolving Conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)

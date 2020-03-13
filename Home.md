@@ -4,7 +4,7 @@
 
 [(3) GEOSldas Zero diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
 
-### Links to Documentation Files in the GEOSldas Fixture ("master" branch)
+### Links to Documentation Files in GEOSldas "master" Branch
 
 [- Checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
 

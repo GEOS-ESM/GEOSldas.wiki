@@ -2,7 +2,7 @@
 
 * [Protocol for Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests) 
 
-- Trivial
+       * Trivial
 * [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
 ## Useful Links:

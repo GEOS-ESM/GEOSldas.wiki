@@ -1,26 +1,29 @@
-**This page describes a developer's responsibilities for submitting a GEOSldas pull request.**
+**This page describes the protocol for submitting a GEOSldas pull request.**
 
 ## Step 0:  Open a GitHub "_issue_" 
-Open a GitHub "_issue_" (that is, **not** a "_pull request_") describing the planned feature or bug fix.  Affix the appropriate GitHub labels and assign the "_issue_" to the GEOSldas team lead.  
+Open a GitHub "_issue_" (i.e., **not** a "_pull request_"):
+* Describe the planned feature, bug fix or other change.  
+* Affix the appropriate GitHub labels.
+* Assign the "_issue_" to the GEOSldas team lead.  
 
-**Proceed with creating a "_pull request_" only after the team lead has approved.** 
+**Proceed with creating a "_pull request_" only after concurrence from the team lead.** 
 
-This step ensures communication across the GEOSldas team.  It is possible that some features must be delayed while other priorities are addressed in the main development stream.
+This step ensures communication across the GEOSldas team and coordination with the GCM developers.  Be aware that some features or fixes have to wait while other priorities are addressed in the main development stream.
 
-## Step 1:  Update your feature branch from develop
+## Step 1:  Update your branch
 
-### Option A: If you have never shared your feature branch with anyone, and have not yet pushed it to GitHub
-Use `git rebase`
-```scritp
+Make sure your `GEOSldas` and `GEOSgcm_GridComp` branches are up-to-date with the respective "develop" branches.  
+
+Use `git rebase` if you have never shared your branch with anyone, and have not yet pushed it to GitHub:
+
+```script
 % git checkout develop
 % git pull origin
 % git checkout <feature-branch>
 % git rebase develop
 ```
-If there are conflicts, you need to resolve them and commit.  (See ????)
 
-### Option B: Otherwise ...
-Use `git merge`
+Otherwise, use `git merge`:
 
 ```script
 % git checkout develop
@@ -28,35 +31,36 @@ Use `git merge`
 % git checkout <feature-branch>
 % git merge develop
 ```
-If there are conflicts, you need to resolve them and commit. (See ???)
+In either case, you need to [resolve conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts), if any, and `commit` again.
 
-## Step 2:  Verify zero-diff nature
-### GEOSgcm_GridComp : All updates to @GEOSgcm_GridComp must pass below AGCM zero-diff tests and GEOSldas nightly test ([click here for nightly test instructions](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests))
-Perform the following sequence of tests.   If a test fails, do not waste resources on subsequent tests until the issue is addressed. For more details on how to run these tests see this page: https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/How-to-Run-GEOS-Zero-Diff-Tests
+## Step 2:  Verify zero-diff 
 
-1. 1-day free run (AMIP) with both baseline and feature executables  
-   Verify all checkpoint/restart files between baseline and feature experiments are identical.
-2. 1-day REPLAY with both baseline and feature executables  
-   Verify all checkpoint/restart files between baseline and feature experiments are identical.
-3. 1-day zero-increment REPLAY with feature executable  
-   Verify all checkpoint/restart files between baseline and feature experiments are identical. This should also be identical to the runs in step 1.
-4. Run regress script (regress/gcm_regress.j)  
-   Verify "success" status from regress job
+a) Conduct **GCM tests** described in the GEOSgcm_GridComp Wiki (required only if `GEOSgcm_GridComp` was modified):
+* https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Zero-diff-changes
+* https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/How-to-Run-GEOS-Zero-Diff-Tests
 
-### GEOSldas : @GEOSldas modifications must pass GEOSldas nightly tests
-   Follow the instructions in [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
+b) Conduct **GEOSldas tests**:
 
-## Step 3:  Create a PR and check that there are no merge conflicts.
-   1. If there are merge conflicts, fix them on the feature branch and repeat step 2.
-   2. Push your feature branch to github if you have not already.
-   3. Create the PR and start the subject with:
-   > Fixes #xxx
-   4. Add the "0-diff" label to your PR
+* https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests
 
 
-Note: _The head of the develop branch may have changed by the time the gatekeepers get to your PR.    Usually this will not affect zero-diff changes, but they may ask you to merge the latest develop into your feature branch and repeat the verification steps above._
+## Step 3:  Create a pull request
+
+Once your branch is verified as zero-diff, create the pull request:
+* Reference the "_issue_" number (created in Step 0 above).
+* If needed, add comments expanding on the original description of the "_issue_".
+* Affix appropriate labels, including "0-diff". 
+
+Check for merge conflicts.  If any, [resolve conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts), if any, `commit` again, and push to GitHub.
+
+**Mark the pull request as "ready for review" _only_ if all of the above steps have been completed.**
+
+A **draft** pull request can be created at any time during the process to provide a forum for discussion and coordinated development.
+
+Note: _The head of the develop branch may have changed by the time the GEOSgcm_GridComp and GEOSldas gatekeepers are ready to merge your pull request.  Usually this will not affect zero-diff changes, but you may be asked to merge the latest "develop" branch into your feature branch and repeat the verification steps above._
 
 
+[TBD: REPLACE THE FOLLOWING WITH AN ABBREVIATED DESCRIPTION, OR SET UP A SEPARATE WIKI PAGE FOR GATEKEEPERS]
 
 # Approval & Merge process
 

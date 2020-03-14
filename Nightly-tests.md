@@ -1,39 +1,43 @@
-## How to Run GEOSldas Nightly Tests
+### This page explains how to run the GEOSldas Nightly Tests.  
 
-This is a mandatory test before a pull request to GEOSldas or GEOSgcm_GridComp repositories.
+If a source code change passes this set of tests, it is considered zero-diff ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)).  Note that the `GEOSldas` tests also check for differences in model diagnostic variables, in addition to differences in restart/checkpoint files.  
 
-Suppose your updates are on two branches: 1) b_geosldas, and 2) b_gcmgridcomp in GEOSldas and GEOSgcm_GridComp repositories, respectively. If you do not have updates in GEOSgcm_GridComp skip to Step 3 without worrying about GEOSldas/Externals.cfg.
+Because `GEOSldas` includes the `GEOSgcm_GridComp` via `GEOSldas/Externals.cfg`, any changes in the `GEOSldas` or `GEOSgcm_GridComp` repositories need to tested.
+
+The reference model/assimilation runs for the tests use the respective `develop` branches.
+
+Suppose your updates are on two branches: 
+1. `b_geosldas` for `GEOSldas` 
+2. `b_gcmgridcomp` for `GEOSgcm_GridComp`
+
+Skip to STEP 3 if you are using the (protected) `develop` branch of `GEOSgcm_GridComp`.
 
 ### STEP 1
-Add, commit and push all updates in b_gcmgridcomp
+Add, commit and push all updates in `b_gcmgridcomp`.
 
 ### STEP 2
-In addition to your updates in b_geosldas, edit GEOSldas/Externals.cfg and set GEOSgcm_GridComp branch to b_gcmgridcomp (see below 5th line "branch").
+In addition to your updates in `b_geosldas`, edit `GEOSldas/Externals.cfg` and point `GEOSgcm_GridComp` to branch  `b_gcmgridcomp` as follows:
 
 `[GEOSgcm_GridComp]`
 
-`required = True`
-
-`repo_url = git@github.com:GEOS-ESM/GEOSgcm_GridComp.git`
-
-`local_path = ./src/Components/GEOSldas_GridComp/@GEOSgcm_GridComp`
+`...`
 
 `branch = b_gcmgridcomp`
 
-`protocol = git`
-
-`sparse = ../../../../config/GEOSgcm_GridComp_ldas.sparse`
-
 ### STEP 3
-Add, commit and push all updates in GEOSldas including the modified GEOSldas/Externals.cfg file to b_geosldas. 
-Build GEOSldas.
+Add, commit and push all updates in `GEOSldas` to `b_geosldas`, including the modified `GEOSldas/Externals.cfg` file. 
 
 ### STEP 4
-Go to install/bin and enter below command:
+Build `GEOSldas`.
 
-./GEOSldas_nightlytest -e `your_email` -g `b_geosldas`
+### STEP 5
+Go to `install/bin` and run the following command:
 
-Upon completion, the script will email a summary of test results to you. A typical test summary should look like below. If 'fail' appears for any of the 3 tests, your modifications have failed the test. 
+`./GEOSldas_nightlytest -e [your_email_address] -g b_geosldas`
+
+Upon completion, the script will send an email with a summary of the test results.  A typical test summary is shown below. 
+
+If 'fail' appears anywhere, the modifications are not zero-diff.  Intentional nonzero-diff results require the approval from the land modeling and assimilation leads before they can be merged ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)). 
 
 `Full Log File: /discover/nobackup/[yourname]/GEOSldas_nightly/logs/LDAS/[date]/log.[time]`
 

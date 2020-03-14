@@ -1,6 +1,6 @@
 # Content:
 
-* [Protocol for Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests) 
+* Protocol for Pull Requests
 
     * [Trivial Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes)
     * [Structural Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Structural-changes)

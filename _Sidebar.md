@@ -1,6 +1,6 @@
 [Home](https://github.com/GEOS-ESM/GEOSldas/wiki)
 
-* [Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)
+* Pull Requests
 
     * [Trivial](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes)
     * [Structural](https://github.com/GEOS-ESM/GEOSldas/wiki/Structural-changes)

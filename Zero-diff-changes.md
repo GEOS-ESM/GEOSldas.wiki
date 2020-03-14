@@ -1,9 +1,13 @@
-# GEOSldas developer's responsibilities for submitting a PR
+**This page describes a developer's responsibilities for submitting a GEOSldas pull request.**
 
-## Step 0. Start by opening an _issue_ (not a _pull request_)
-Assign the issue to the GCM/GEOSldas team leader and only proceed with a PR when the team leader has approved.   It is anticipated that some features will be delayed over significant periods of time while other priorities are addressed in the main development stream.
+## Step 0:  Open a GitHub "_issue_" 
+Open a GitHub "_issue_" (that is, **not** a "_pull request_") describing the planned feature or bug fix.  Affix the appropriate GitHub labels and assign the "_issue_" to the GEOSldas team lead.  
 
-## Step 1. Update your feature branch from develop
+**Proceed with creating a "_pull request_" only after the team lead has approved.** 
+
+This step ensures communication across the GEOSldas team.  It is possible that some features must be delayed while other priorities are addressed in the main development stream.
+
+## Step 1:  Update your feature branch from develop
 
 ### Option A: If you have never shared your feature branch with anyone, and have not yet pushed it to GitHub
 Use `git rebase`
@@ -26,7 +30,7 @@ Use `git merge`
 ```
 If there are conflicts, you need to resolve them and commit. (See ???)
 
-## Step 2. Verify zero-diff nature
+## Step 2:  Verify zero-diff nature
 ### GEOSgcm_GridComp : All updates to @GEOSgcm_GridComp must pass below AGCM zero-diff tests and GEOSldas nightly test ([click here for nightly test instructions](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests))
 Perform the following sequence of tests.   If a test fails, do not waste resources on subsequent tests until the issue is addressed. For more details on how to run these tests see this page: https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/How-to-Run-GEOS-Zero-Diff-Tests
 
@@ -42,7 +46,7 @@ Perform the following sequence of tests.   If a test fails, do not waste resourc
 ### GEOSldas : @GEOSldas modifications must pass GEOSldas nightly tests
    Follow the instructions in [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
-## Step 3. Create a PR and check that there are no merge conflicts.
+## Step 3:  Create a PR and check that there are no merge conflicts.
    1. If there are merge conflicts, fix them on the feature branch and repeat step 2.
    2. Push your feature branch to github if you have not already.
    3. Create the PR and start the subject with:

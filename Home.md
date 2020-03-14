@@ -2,7 +2,11 @@
 
 * [Protocol for Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests) 
 
-       * Trivial
+       1. (Trivial Changes)[https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes]
+       2. (Structural Changes)[https://github.com/GEOS-ESM/GEOSldas/wiki/Structural-changes]
+       3. (Zero-diff changes)[https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes]
+       4. (Nonezero-diff changes)[https://github.com/GEOS-ESM/GEOSldas/wiki/Nonzero-diff-changes]
+
 * [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
 
 ## Useful Links:

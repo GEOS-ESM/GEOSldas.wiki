@@ -1,52 +1,59 @@
 ### This page explains how to run the GEOSldas Nightly Tests.  
 
-If a source code change passes this set of tests, it is considered zero-diff ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)).  Note that the `GEOSldas` tests also check for differences in model diagnostic variables, in addition to differences in restart/checkpoint files.  
+If a source code change passes the set of GEOSldas Nightly Tests, it is considered zero-diff ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)).  
+The tests also check for differences in model diagnostic variables, in addition to differences in restart/checkpoint files.  
 
-Because `GEOSldas` includes the `GEOSgcm_GridComp` repository via `GEOSldas/Externals.cfg`, any changes in the `GEOSldas` or `GEOSgcm_GridComp` repositories need to tested.
+**Any changes in the** `GEOSldas` **or** `GEOSgcm_GridComp` **repositories must be tested** 
+(because `GEOSldas` includes the `GEOSgcm_GridComp` repository via `GEOSldas/Externals.cfg`).
 
-The reference model/assimilation runs for the tests use the respective `develop` branches.
+The reference runs for the tests use the respective `develop` branches.
 
 Suppose your updates are on two branches: 
-1. `b_geosldas` for `GEOSldas` 
-2. `b_gcmgridcomp` for `GEOSgcm_GridComp`
-
-Skip to STEP 3 if you are using the (protected) `develop` branch of `GEOSgcm_GridComp`.
+1. `b_mygeosldas`    for `GEOSldas` 
+2. `b_mygcmgridcomp` for `GEOSgcm_GridComp`
 
 ### STEP 1
-Add, commit and push all updates in branch `b_gcmgridcomp`.
+Make sure `b_mygeosldas` has been pushed to GitHub.
+
+If your modifications _only_ impact `GEOSgcm_GridComp`:
+1. Create a new `GEOSldas` branch `b_mygeosldas` off the `develop` branch.
+2. Edit `GEOSldas/Externals.cfg` and point `GEOSgcm_GridComp` to your branch `b_mygcmgridcomp` as follows:
+```script
+[GEOSgcm_GridComp]
+...
+branch = b_mygcmgridcomp
+```
+3. Commit and push to GitHub.
 
 ### STEP 2
-In addition to your updates in `b_geosldas`, edit `GEOSldas/Externals.cfg` and point `GEOSgcm_GridComp` to your branch `b_gcmgridcomp` as follows:
+Run the following commands:
+```script
+cd /discover/home/mathomp4/SI_Team/scripts/systest/
 
-`[GEOSgcm_GridComp]`
-
-`...`
-
-`branch = b_gcmgridcomp`
-
-### STEP 3
-Add, commit and push all updates in `GEOSldas` to branch `b_geosldas`, including the modified `GEOSldas/Externals.cfg` file. 
-
-### STEP 4
-Build `GEOSldas`.
-
-### STEP 5
-Go to the `install/bin` directory and run the following command:
-
-`./GEOSldas_nightlytest -e [your_email_address] -g b_geosldas`
+./LDAS_Nightly_Cron.csh -b [branch] -e [email] -b [sponsor] -s  
+```
+where `[branch]` is your `GEOSldas` branch name (e.g., `b_mygeosldas`), 
+`[email]` is your email address, and 
+`[sponsor]` is your NCCS sponsor code (e.g., `g0610`).
+The optional input argument `-s` selects an abbreviated set of tests (excluding the debug and GNU compiler tests).  Gatekeepers should _not_ use `-s`.
 
 Upon completion, the script will send an email with a summary of the test results.  A typical test summary is shown below. 
 
-If 'fail' appears anywhere, the modifications are not zero-diff.  Intentional nonzero-diff results require the approval from the land modeling and assimilation leads before they can be merged ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)). 
+If 'fail' appears anywhere, the modifications are not zero-diff. Nonzero-diff results, even when unavoidable or intentional, require approval from the modeling and land assimilation leads before they can be merged ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)). 
 
-_**[TBD: ADD BRIEF OVERVIEW OF NIGHTLY TESTS HERE OR ON NEW PAGE]**_
+```script
+Runtype    CVS  Build Build Time Model Run/Compare Assim Run/Compare
+--------------------------------------------------------------------
+conus       --  pass  11 min     pass/pass          -- / -- 
+global      --  pass   --        pass/pass         pass/pass
+globalcs    --  pass   --        pass/pass          -- / -- 
+globalcscn  --  pass   --        pass/pass          -- / -- 
+```
 
-`Full Log File: /discover/nobackup/[yourname]/GEOSldas_nightly/logs/LDAS/[date]/log.[time]`
+The tests cover different aspects of GEOSldas:
+* "conus" is a Catchment simulation over the CONUS domain in the EASEv2 tile space.
+* "global" is a global Catchment simulation in the EASEv2 tile space, with the "assimilation" case testing GEOSldas as used SMAP L4_SM system.
+* "globalcs" is a global Catchment simulation in the cube-sphere tile space.
+* "globalcscn" is a global CatchmentCN simulation in the cube-sphere tile space.
 
-`Runtype    CVS  Build Build Time Model Run/Compare Assim Run/Compare`
-
-`-------    ---  ----- ---------- ----------------- -----------------`
-
-`conus       --  pass  11 min     pass/pass          -- / -- `        
-`global      --  pass   --        pass/pass         pass/pass`       
-`globalcs    --  pass   --        pass/pass          -- / -- `        
+ 

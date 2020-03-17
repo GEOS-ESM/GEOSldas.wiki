@@ -42,6 +42,8 @@ Upon completion, the script will send an email with a summary of the test result
 If 'fail' appears anywhere, the modifications are not zero-diff. Nonzero-diff results, even when unavoidable or intentional, require approval from the modeling and land assimilation leads before they can be merged ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)). 
 
 ```script
+Full Log File: /discover/nobackup/[username]/GEOSldas_nightly/logs/LDAS/[YYYY-MM-DD]/log.[HH:MM:SS]
+
 Runtype    CVS  Build Build Time Model Run/Compare Assim Run/Compare
 --------------------------------------------------------------------
 conus       --  pass  11 min     pass/pass          -- / -- 
@@ -49,6 +51,8 @@ global      --  pass   --        pass/pass         pass/pass
 globalcs    --  pass   --        pass/pass          -- / -- 
 globalcscn  --  pass   --        pass/pass          -- / -- 
 ```
+
+See "Full Log File" for additional information.
 
 The tests cover different aspects of GEOSldas:
 * "conus" is a Catchment simulation over the CONUS domain in the EASEv2 tile space.

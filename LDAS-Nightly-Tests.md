@@ -1,7 +1,4 @@
-### This page explains how to run the LDAS Nightly Tests.  
-
-If a `GEOSldas` source code change passes the set of LDAS Nightly Tests, it is considered zero-diff ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)).  
-The tests also check for differences in model diagnostic variables, in addition to differences in restart/checkpoint files.  
+If a `GEOSldas` source code change passes the set of LDAS Nightly Tests, it is considered zero-diff ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)).  The LDAS tests also check for differences in model diagnostic variables, in addition to differences in restart/checkpoint files.  
 
 **Any changes in the** `GEOSldas` **or** `GEOSgcm_GridComp` **repositories must be tested** because `GEOSldas` includes the `GEOSgcm_GridComp` repository via `GEOSldas/Externals.cfg`.
 
@@ -54,6 +51,8 @@ globalcscn  --  pass   --        pass/pass          -- / --
 See the "Full Log File" for additional information.
 
 If 'fail' appears anywhere, the modifications are _not_ zero-diff. Nonzero-diff results, even when unavoidable or intentional, require approval from the modeling and land assimilation leads before they can be merged ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Pull-requests)). 
+
+Occasionally, tests may fail because of issues with Discover or because the team is in the process of updating the test baseline. If you think this may happening, please check with the gatekeepers or the software infrastructure team. 
 
 The tests cover different aspects of the LDAS:
 * "conus" is a Catchment model simulation over the CONUS domain in the EASEv2 tile space.

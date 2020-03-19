@@ -1,30 +1,24 @@
-# Content:
+## Content:
 
-* Protocol for Pull Requests
-
-    * [Trivial Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes)
-    * [Structural Changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Structural-changes)
-    * [Zero-diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Zero-diff-changes)
-    * [Nonezero-diff changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Nonzero-diff-changes)
-
-* [How to Run GEOSldas Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Nightly-Tests)
+* [Protocol for GEOSldas Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
+* [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests)
 
 ## Useful Links:
 
 Note: The following links point to files or pages outside the GEOSldas Wiki.  
 
-### Links to Documentation Files in GEOSldas Source Code:
+### Links to documentation files in the GEOSldas source code:
 
-* [Checkout, build, setup, and run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
+* [Checkout, build, setup, and run](https://github.com/GEOS-ESM/GEOSldas/blob/master/README.md) 
 
 * [Surface meteorological forcing and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/README.metforcing_and_bcs.md)
 
 * [Change log](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/CHANGELOG.md)
 
-* [GEOSldas Tutorial (Download Powerpoint File)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
+* [Tutorial (download pptx file)](https://github.com/GEOS-ESM/GEOSldas/blob/master/doc/GEOSldas-tutorial.pptx) 
 
 Note: The above links point to the GEOSldas "master" branch.  More up-to-date versions may be on the "develop" branch.
 
 ### Links to GEOSgcm_GridComp Wiki:
 
-* [Resolving Conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)
+* [Resolving conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)

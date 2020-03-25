@@ -22,7 +22,19 @@ branch = b_mygcmgridcomp
 3. Commit and push to GitHub.
 
 ### Step 2
-Run the following commands:
+Make sure `nccmp` is in your PATH.  This can be done by linking to one of the following:
+```script
+/discover/home/mathomp4/local-SLES11/bin/nccmp
+/discover/home/mathomp4/local-SLES12/bin/nccmp
+```
+In SLES12, you can also use:
+```script
+module load nccmp/1.8.2.1
+```
+
+
+
+Then run the following commands:
 ```script
 cd /discover/home/mathomp4/SI_Team/scripts/systest/
 

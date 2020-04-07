@@ -51,7 +51,7 @@ where `[branch]` is your `GEOSldas` branch name (e.g., `b_mygeosldas`),
 `[sponsor]` is your NCCS sponsor code (e.g., `g0610`).
 The `-t` arguments specify the specific set of tests that must be conducted by developers (see below for details).
 
-(The `LDAS_Nightly_Cron.csh` script can be executed with a subset of these tests, but `-t conus` **must** always be selected as the **first** test because the script re-uses the build generated during the "conus" test.)
+(The `LDAS_Nightly_Cron.csh` script can be executed with a subset of these tests, but `-t conus` **must always** be selected as the **first** test because the script re-uses the checkout and build generated during the "conus" test.)
 
 ### Test results
 
@@ -82,5 +82,7 @@ The tests cover different aspects of the LDAS:
 * "global" is a global Catchment model simulation in the EASEv2 tile space, with the "assimilation" case testing GEOSldas as used SMAP L4_SM system.
 * "globalcs" is a global Catchment model simulation in the cube-sphere tile space.
 * "globalcscn" is a global CatchmentCN model simulation in the cube-sphere tile space.
+
+Additional LDAS tests with debug and/or GNU-compiler builds are available (see `/discover/nobackup/mathomp4/SystemTests/runs/`).
 
  

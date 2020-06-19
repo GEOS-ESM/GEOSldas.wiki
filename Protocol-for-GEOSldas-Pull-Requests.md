@@ -1,6 +1,6 @@
 **Developers must adhere to this protocol to have their changes adopted in future releases.**
 
-The `GEOSldas` repository has two protected branches, `develop` and `master`.  Generally, new features and bug fixes are first merged into the `develop` branch and are subsequently merged from `develop` into `master`, from where new releases are issued.  
+The `GEOSldas` repository has two protected branches, `develop` and `main`.  Generally, new features and bug fixes are first merged into the `develop` branch and are subsequently merged from `develop` into `main`, from where new releases are issued.  
 
 A key piece of information is whether source code modifications reproduce binary identical results in the [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests).  If so, the modifications are considered "zero-diff".  This _should_ be true for all 
 [trivial](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes) and 

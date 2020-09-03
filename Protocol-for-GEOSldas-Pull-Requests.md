@@ -70,7 +70,7 @@ Create matching pull requests for the `GEOSldas` and `GEOSgcm_GridComp` reposito
 * It is good practice to start with a **draft** pull request (see drawdown option provided with green button on 2nd page in the process).
 * Reference the "_issue_" number (created in Step 1 above).
 * If needed, add comments expanding on the original description of the "_issue_".
-* Affix appropriate labels.  Must indicate whether "0-diff" or "not 0-diff".
+* Affix appropriate labels.  **Must** indicate whether "0-diff" or "not 0-diff".  
 
 Check for merge conflicts.  If any, [resolve conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts), `commit` again, and `push` to GitHub.
 
@@ -79,7 +79,7 @@ Check for merge conflicts.  If any, [resolve conflicts](https://github.com/GEOS-
 ***
 ### Additional considerations
 
-* Feel free to create a **draft** pull request at any time during the above process.  **Draft** pull requests provide a forum for discussion and development.  At the same time, the gatekeepers know not to worry about merging. 
+* Feel free to create a **draft** pull request at any time during the above process.  **Draft** pull requests provide a forum for discussion and development.  At the same time, the gatekeepers know not to worry about merging.  It is helpful to affix the label _"Contingent - Do Not Approve"_ until the pull request is ready for review.
 
 * The head of the `develop` branch may have changed by the time the `GEOSgcm_GridComp` and `GEOSldas` gatekeepers are ready to merge your pull request.  Usually this will not affect zero-diff changes, but you may be asked to merge the latest `develop` branch into your branch again and repeat the verification steps above.
 

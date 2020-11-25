@@ -22,3 +22,7 @@ Note: The above links point to the GEOSldas "main" branch.  More up-to-date vers
 ### Links to GEOSgcm_GridComp Wiki:
 
 * [Resolving conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)
+
+### Links to mepo Wiki: A tool to manage Multiple git rEPOsitories
+
+* [Home (mepo)](https://github.com/GEOS-ESM/mepo/wiki)

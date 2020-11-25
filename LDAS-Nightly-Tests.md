@@ -4,7 +4,7 @@ The LDAS Nightly Tests are a set of short, self-contained `GEOSldas` runs that m
 
 **Objective**:  If at all possible, the modified and original source code should generate test run output that is binary identical. If so, the modifications are considered "zero-diff" ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-Pull-requests)).
 
-**Any changes in the** `GEOSldas` **or** `GEOSgcm_GridComp` **repositories must be tested** because `GEOSldas` includes the `GEOSgcm_GridComp` repository via `GEOSldas/Externals.cfg`.
+**Any changes in the** `GEOSldas` **or** `GEOSgcm_GridComp` **repositories must be tested** because `GEOSldas` includes the `GEOSgcm_GridComp` repository via `GEOSldas/components.yaml`.
 
 The reference runs for the tests use the respective `develop` branches.
 
@@ -19,11 +19,11 @@ Suppose you have updates on one or both of two branches:
 
 Make sure `b_mygeosldas` and/or `b_mygcmgridcomp` have been pushed to GitHub.
 
-If your modifications _only_ impact `GEOSldas`, make sure `GEOSldas/Externals.cfg` is pointed to the develop branch of `GEOSgcm_GridComp`.
+If your modifications _only_ impact `GEOSldas`, make sure `GEOSldas/components.yaml` is pointed to the develop branch of `GEOSgcm_GridComp`.
 
 If your modifications _only_ impact `GEOSgcm_GridComp`:
 1. Create a new `GEOSldas` branch `b_mygeosldas` off the `develop` branch.
-2. Edit `GEOSldas/Externals.cfg` and point `GEOSgcm_GridComp` to your branch `b_mygcmgridcomp` as follows:
+2. Edit `GEOSldas/components.yaml` and point `GEOSgcm_GridComp` to your branch `b_mygcmgridcomp` as follows:
 ```script
 [GEOSgcm_GridComp]
 ...
@@ -34,17 +34,13 @@ branch = b_mygcmgridcomp
 
 ### Step 2: Run Test Script
 
-Make sure `nccmp` is in your PATH.  It is available here:
-| System           | Path                                               |
-|------------------|----------------------------------------------------|
-| NCCS SLES11      | `/discover/home/mathomp4/local-SLES11/bin/nccmp`   |
-| NCCS SLES12      | `/usr/local/other/nccmp/1.8.2.1/gcc-9.2/bin/nccmp` |
+Make sure `nccmp` is in your PATH.  (At NCCS, use `module load nccmp/1.8.6.5`.)
 
 Then run the following commands:
 ```script
 cd /discover/home/mathomp4/SI_Team/scripts/systest/
 
-./LDAS_Nightly_Cron.csh -b [branch] -e [email] -s [sponsor] -t conus -t global -t globalcs -t globalcscn  
+./LDAS_Nightly_Cron.csh -b [branch] -e [email] -s [sponsor] -t conus -t global -t globalcs -t globalcnclm4  
 ```
 where `[branch]` is your `GEOSldas` branch name (e.g., `b_mygeosldas`), 
 `[email]` is your email address, and 
@@ -60,12 +56,12 @@ Upon completion, the script will send an email with a summary of the test result
 ```script
 Full Log File: /discover/nobackup/[username]/GEOSldas_nightly/logs/LDAS/[YYYY-MM-DD]/log.[HH:MM:SS]
 
-Runtype    CVS  Build Build Time Model Run/Compare Assim Run/Compare
---------------------------------------------------------------------
-conus       --  pass  11 min     pass/pass          -- / -- 
-global      --  pass   --        pass/pass         pass/pass
-globalcs    --  pass   --        pass/pass          -- / -- 
-globalcscn  --  pass   --        pass/pass          -- / -- 
+Runtype         Clone Build Build Time Model Run/Compare Assim Run/Compare
+-------         ----- ----- ---------- ----------------- -----------------
+conus           pass  pass  12 min     pass/pass          -- / --        
+global           --    --    --        pass/pass         pass/pass       
+globalcs         --    --    --        pass/pass         pass/pass       
+globalcnclm4     --    --    --        pass/pass          -- / --        
 ```
 
 See the "Full Log File" for additional information.
@@ -81,7 +77,7 @@ The tests cover different aspects of the LDAS:
 * "conus" is a Catchment model simulation over the CONUS domain in the EASEv2 tile space.
 * "global" is a global Catchment model simulation in the EASEv2 tile space, with the "assimilation" case testing GEOSldas as used SMAP L4_SM system.
 * "globalcs" is a global Catchment model simulation in the cube-sphere tile space.
-* "globalcscn" is a global CatchmentCN model simulation in the cube-sphere tile space.
+* "globalcnclm4" is a global CatchmentCNCLM4 model simulation in the EASEv2 tile space.
 
 Additional LDAS tests with debug and/or GNU-compiler builds are available (see `/discover/nobackup/mathomp4/SystemTests/runs/`).
 

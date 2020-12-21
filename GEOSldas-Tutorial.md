@@ -181,7 +181,7 @@ Edit the sample input file `YOUR_exeinp.txt` created by the following command:
 ```
   ./ldas_setup sample –-exeinp> YOUR_exeinp.txt 
 ```
-####Required Experiment Information example:
+#### Required Experiment Information example:
 
 **Experiment Info**
 ```
@@ -198,11 +198,34 @@ RESTART                 : 0
 #RESTART_PATH           : /discover/nobackup/users/MERRA3/SMAP_Nature_v4.1/
 #RESTART_DOMAIN         : SMAP_EASEv2_M36_GLOBAL
 ```
+In case of:
+```
+RESTART : 1 
+```
+Have restarts from
+a) a GEOSldas simulation on the same grid and the same or larger domain or 
+b) a global LDASsa simulation on the same grid
 
+Except for `RESTART=1`, SPIN-UP is REQUIRED in almost all the cases.
 
+**Meteorological Forcings**
+```
+MET_TAG              : M2COR_cross
+MET_PATH             : /discover/nobackup/projects/gmao/merra/iau/merra_land/MERRA2_land_forcing/
+```
+**Land Boundary Conditions Directory**
+```
+BCS_PATH             : /discover/nobackup/ltakacs/bcs/Icarus-NLv3/Icarus-NLv3_EASE/SMAP_EASEv2_M36/
+```
+**Coupling of LDAS to ADAS (_LADAS_)**
+```
+LADAS COUPLING      : 0                     
+```                                                          
+Where:
+0 means LDAS is not coupled with ADAS (default)              
+1 means LDAS is coupled with ADAS ${ADAS_exp}   
 
-
-
+**GEOSldas Parameters**
 
 ### Configure computing resources
 ### Run ldas_setup to create an experiment for model or assimilation runs

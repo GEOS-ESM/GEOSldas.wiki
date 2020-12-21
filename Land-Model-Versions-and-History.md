@@ -52,6 +52,10 @@ GEOSldas can also be run with older versions of the bcs.  Note, however, that GE
 ```
 were patched to work with GEOSldas (and still work with LDASsa). Request can be sent to GEOSldas group and someone will assist you if you need some of the older bcs directories to work. 
 
+### Land Model Versions Table comparisons
+
+Table for parameter differences in **Icarus-2_0_p1** and **Icarus-NLv3**
+
 |      Parameter        |       Icarus-2_0_p1 (and MERRA-2)                 |              Icarus-NLv3 (**New Land**)                        |
 |:---------------------:|:-------------------------------------------------:|:--------------------------------------------------------------:|
 | Soil                  |NGDC (5-arcmin texture with 12 soil types)         | HWSD (30-arcmin texture with 253 soil types)                   | 

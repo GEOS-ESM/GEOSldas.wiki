@@ -16,7 +16,7 @@ When pushing changes back to a GitHub repository that was cloned via the “http
 
 ### How to check out, build and prepare for ldas_setup
 
-More up-to-date details may be found on the `develop` branch in README.md file. 
+More up-to-date details may be found on the `develop` branch in **README.md** file. 
 
 #### GEOSldas Fixture
 
@@ -175,6 +175,34 @@ make -j6 install
 If you are at NCCS, you **should** run `make -j6 install` on an interactive _compute_ node.
 
 ### Configure experiment
+
+Edit the sample input file `YOUR_exeinp.txt` created by the following command:
+
+```
+  ./ldas_setup sample –-exeinp> YOUR_exeinp.txt 
+```
+####Required Experiment Information example:
+
+**Experiment Info**
+```
+EXP_ID                  : merra2_cf180
+EXP_DOMAIN              : CF0180x6C_CONUS
+NUM_ENSEMBLE            : 1
+BEG_DATE                : 20140101 000000
+END_DATE                : 20140301 000000
+```
+**Restart Info**
+```
+RESTART                 : 0
+#RESTART_ID             : SMAP_Nature_v4.1
+#RESTART_PATH           : /discover/nobackup/users/MERRA3/SMAP_Nature_v4.1/
+#RESTART_DOMAIN         : SMAP_EASEv2_M36_GLOBAL
+```
+
+
+
+
+
 
 ### Configure computing resources
 ### Run ldas_setup to create an experiment for model or assimilation runs

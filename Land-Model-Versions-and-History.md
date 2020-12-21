@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 `GEOSldas` is the software of the stand-alone land modeling and assimilation components of the Goddard Earth Observing System (GEOS) model.  GEOSldas is a fully ESMF-compliant successor of the legacy `LDASsa` software suite and supports discretizations (tiles) on the lat/lon, EASE, and cube-sphere grids. 
 
@@ -52,9 +52,8 @@ GEOSldas can also be run with older versions of the bcs.  Note, however, that GE
 ```
 were patched to work with GEOSldas (and still work with LDASsa). Request can be sent to GEOSldas group and someone will assist you if you need some of the older bcs directories to work. 
 
-### Land Model Versions Table comparisons
+#### Land Model Versions 
 
-Table for parameter differences in **Icarus-2_0_p1** and **Icarus-NLv3**
 
 |      Parameter        |       Icarus-2_0_p1 (and MERRA-2)                 |              Icarus-NLv3 (**New Land**)                        |
 |:---------------------:|:-------------------------------------------------:|:--------------------------------------------------------------:|
@@ -73,4 +72,37 @@ Table for parameter differences in **Icarus-2_0_p1** and **Icarus-NLv3**
 **MERRA-2:** 
 See also Table 2 of Reichle et al. 2017, Assessment of MERRA-2 Land Surface Hydrology Estimates, J Climate (doi:10.1175/JCLI-D-16-0720.1)
 
+
+
+|      Parameter                                |       Icarus-2_0_p1 (and MERRA-2)  | GEOSldas_m4-17_0 (Sarith Mahanama v24_C05_GOSWIMplus)  | GEOSldas v17.8.0 (and GEOSldas_m4-17_7)|
+|:---------------------------------------------:|:----------------------------------:|:------------------------------------------------------:|:--------------------------------------:|
+|WEMIN                                          |            26                      | 13                                                     |13                                      |
+|AICEV (relevant to snow cover fraction mapping)|        0.149                       | 0.107                                                  |0.107                                   |
+|AICEN (relevant to snow cover fraction mapping)|           19.851                   | 19.893                                                 |19.893                                  |
+|CSOIL_2 (heat capacity of surface ground layer)|200                          |70,000  (re-introduces pre-MERRA value; implies DZ_TSURF=0.05m)|70,000                                  |
+|RSSWILT IN SUBROUTINE RSURFP2                  | 500                                | 2000                                                   |500                                     |
+|ASTRFR IN SUBROUTINE ENERGY2                   | 0.333                              |1.                                                      |0.333                                   |
+|STEXP IN SUBROUTINE ENERGY2                    |1.                                  |2.                                                      |1.                                      |
+|IN SUBROUTINE RZDRAIN                          | n/a                                | IF(SRFLW < 0.) SRFLW = 0.01*SRFLW                      |IF(SRFLW < 0.) SRFLW = 0.04*SRFLW       |
+|IN SUBROUTINE RZDRAIN                          | RZAVE <= 0.                        | RZAVE <= 1.e-4                                         |RZAVE <= 1.e-4                          |
+|SUBROUTINE BASE                                |AMIN1(cond)                         | Unit correction no effect AMIN1(1000.*cond)         |Unit correction no effect AMIN1(1000.*cond)|
+|catchment.F90                                  |Dampen oscillations (except ITYP=1) |Dampen oscillations for all types                       |Dampen oscillations for all types       |
+
+
+
+|      Parameter                                |       Icarus-2_0_p1 (and MERRA-2)  | GEOSldas_m4-17_7 (and *17_6 and *17_0) (NRv7.2 and Sarith Mahanama v24_C05_GOSWIMplus)
+
+|:---------------------------------------------:|:----------------------------------:|:-------------------------------------------------------------------------------------------:|
+|  Thermal conductivity bug fix                 |         Bug                        |          Fixed                                                                              |
+|Calculation of effective vegetation height for use in roughness height and displacement height estimates| ZVG = {Z2 – (Z2 – MIN_VEG_HEIGHT)} * exp (-LAI) where Z2 is canopy height & MIN_VEG_HEIGHT=0.01 ; ZOT = 0.13 * ZVG * s    (Icarus: s=2; MERRA-2: s=1) ; DOT = 0.66 *ZVG 
+Icarus (up to and including Icarus-3_2) has effectively Z0_FORMULATION=2, with Z2 from look-up table. MERRA-2 has effectively Z0_FORMULATION=0.| ZVG = {Z2 – 0.5 * (Z2 – MIN_VEG_HEIGHT)} * exp (-LAI)
+
+where Z2 is canopy height & MIN_VEG_HEIGHT=0.01
+
+ZOT = 0.13 * ZVG
+DOT = 0.66 *ZVG
+
+Z0_FORMULATION=3, with Z2 meant to be from JPL Lidar canopy height dataset.
+
+**GEOSldas v17.8.0 reverts to modified Z0_FORM=2, adding simple tree SAI, mean to be used with Z2 from lookup table** |
 

@@ -4,7 +4,7 @@
 
 In late 2019, GEOSldas version control transitioned from **CVS** to **Git**. The Git tag v17.8.0  is the close scientific equivalent the LDASsa CVS tag LDASsa_m3-16_6_p2 (used to generate the Version 4 SMAP L4_SM product), it includes model components for Catchment and CatchmentCN.  It also includes assimilation components for Catchment.
 
-### Some History of previous CVS tags
+### History of previous CVS tags
 
 **GEOSldas_m4-17_7** includes model components for Catchment and CatchmentCN.  It also includes assimilation components for Catchment.  The science version is the equivalent of the reichle-LDASsa_m3-16_6_p1 LDASsa tag (used to generate the Version 4 SMAP L4_SM product).  New configuration parameters (LAND_PARAMS) replace the LAND_UPD compiler flag.
 
@@ -12,18 +12,20 @@ In late 2019, GEOSldas version control transitioned from **CVS** to **Git**. The
 
 **GEOSldas_m4-17_0** is the first ever stable GEOSldas tag.  It includes only the land model (and ensemble perturbations).  The assimilation components do not work!  The tag combines a new CVS module (“m4”) with a new science version of the Catchment model (“17_0”; see section “Land Model Versions” on this page).  Both Catchment and CatchmentCN are supported, as is the snow impurity module (GOSWIM).
 
-** More information on current tags **
+**More information on current tags**
 ```script
 https://github.com/GEOS-ESM/GEOSldas/tags
 ```
 ### Catchment model version
-Beginning with **GEOSldas_m4-17_7**,  the Catchment model version can be selected through the LAND_PARAMS input parameter. Current options are:
+Beginning with **GEOSldas_m4-17_7**, the Catchment model version can be selected through the LAND_PARAMS input parameter.
 
+Current options are:
 **Icarus**      : Current DEFAULT for the Icarus AGCM (Scientifically close to MERRA-2)
 **V24_C05**     : DEFAULT for GEOSldas_m4-17_0
 **NRv7.2**      : Current DEFAULT since GEOSldas_m4-17_6
 
-The `SMAP NRv7.2` version of the Catchment model is the current default. The **Icarus** option is similar but not identical to the **MERRA-2** version of the Catchment model.
+The `SMAP NRv7.2` version of the Catchment model is the current default.
+The **Icarus** option is similar but not identical to the **MERRA-2** version of the Catchment model.
 
 ### Boundary conditions (bcs):
 There are new bcs to go with the “NRv7.2” version of the Catchment model ([see Surface meteorological forcing and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/blob/main/doc/README.metforcing_and_bcs.md)).

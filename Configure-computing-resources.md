@@ -3,7 +3,7 @@ Up-to-date version of ([README.md](https://github.com/GEOS-ESM/GEOSldas/blob/mai
 ```
 ./ldas_setup sample –-batinp> YOUR_batinp.txt
 ```
-Edit these sample files following the examples and comments here or within the sample files.
+Edit this sample file following the examples and comments here or within the sample file.
 
 **REQUIRED inputs**
 ```

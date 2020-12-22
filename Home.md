@@ -3,7 +3,6 @@
 * [Protocol for GEOSldas Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests)
 * [Land Model Versions and History](https://github.com/GEOS-ESM/GEOSldas/wiki/Land-Model-Versions-and-History)
-* [GEOSldas Tutorial](https://github.com/GEOS-ESM/GEOSldas/wiki/GEOSldas-Tutorial)
 
 ## Useful Links:
 

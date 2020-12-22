@@ -28,54 +28,41 @@ Other **RESTART** options:
 Use one of the following options if you have a GEOSldas- or LDASsa-produced restart file:             
                                                           
 `RESTART: 1`
-
-⋅⋅⋅YES, have restart file from GEOSldas or LDASsa in SAME tile space (grid) with SAME boundary conditions and SAME snow model parameter (WEMIN). 
-
-⋅⋅⋅GEOSldas-produced restart can be for the same or a larger domain.                                  
-
-⋅⋅⋅LDASsa-produced restart *must* be for the GLOBAL domain.                                           
+* YES, have restart file from GEOSldas or LDASsa in SAME tile space (grid) with SAME boundary conditions and SAME snow model parameter (WEMIN). 
+* GEOSldas-produced restart can be for the same or a larger domain.                                  
+* LDASsa-produced restart *must* be for the GLOBAL domain.                                           
                                                           
 `RESTART: 2`
-
-⋅⋅⋅YES, have restart file from GEOSldas or LDASsa but in a DIFFERENT tile space (grid) or with DIFFERENT boundary conditions or DIFFERENT snow model parameter (WEMIN).                          
-
-⋅⋅⋅Restart *must* be for the GLOBAL domain.               
+* YES, have restart file from GEOSldas or LDASsa but in a DIFFERENT tile space (grid) or with DIFFERENT boundary conditions or DIFFERENT snow model parameter (WEMIN).                          
+* Restart *must* be for the GLOBAL domain.               
                                                           
 Use one of the following options if you **DO NOT** have a GEOSldas- or LDASsa-produced restart file:             
                                                           
 `RESTART: 0`
-
-⋅⋅⋅Cold start from arbitrary some old restart.            
+* Cold start from arbitrary some old restart.            
                                                           
 `RESTART: M`
-
-⋅⋅⋅Re-tile from archived MERRA-2 restart file.            
+* Re-tile from archived MERRA-2 restart file.            
                                                           
 `RESTART: F`
-
-⋅⋅⋅Re-tile from FP (Forward Processing) restart file.     
+* Re-tile from FP (Forward Processing) restart file.     
                                                           
 `RESTART: G`
-
-⋅⋅⋅Re-tile from any AGCM catch[cn]_internal_rst file.
+* Re-tile from any AGCM catch[cn]_internal_rst file.
 
 Specify experiment ID/location of restart file:
                                                           
 For `RESTART=1` or `RESTART=2`:
-
-⋅⋅⋅Specify RESTART_ID, RESTART_PATH, RESTART_DOMAIN with restarts stored as follows: RESTART_PATH/RESTART_ID/output/RESTART_DOMAIN/rs/    
+* Specify RESTART_ID, RESTART_PATH, RESTART_DOMAIN with restarts stored as follows: RESTART_PATH/RESTART_ID/output/RESTART_DOMAIN/rs/    
                                                           
 For `RESTART=0` or `RESTART=M` or `RESTART=F`:
-
-⋅⋅⋅There is no need to specify RESTART_ID, RESTART_PATH, and RESTART_DOMAIN.                                    
+* There is no need to specify RESTART_ID, RESTART_PATH, and RESTART_DOMAIN.                                    
                                                           
 For `RESTART=G`:                                           
 
-⋅⋅⋅RESTART_ID   : full_path_to_AGCM_experiment_directory
-
-⋅⋅⋅RESTART_PATH : full_path_of_the_AGCM_restart_file
-
-⋅⋅⋅RESTART_DOMAIN is NOT required.    
+* RESTART_ID   : full_path_to_AGCM_experiment_directory
+* RESTART_PATH : full_path_of_the_AGCM_restart_file
+* RESTART_DOMAIN is NOT required.    
                                                           
 IMPORTANT:                                               
 Except for `RESTART=1`, SPIN-UP is REQUIRED in almost the cases.
@@ -97,11 +84,8 @@ BCS_PATH             : /discover/nobackup/ltakacs/bcs/Icarus-NLv3/Icarus-NLv3_EA
 ```
 LADAS COUPLING      : 0
 ```
-Where:
-
-⋅⋅⋅0 -- LDAS is not coupled with ADAS (default)
-
-⋅⋅⋅1 -- LDAS is coupled with ADAS ${ADAS_exp}
+* 0 -- LDAS is not coupled with ADAS (default)
+* 1 -- LDAS is coupled with ADAS ${ADAS_exp}
 
 **GEOSldas Parameters**
 
@@ -124,19 +108,15 @@ Surface meteorological forcing: Horizonal interpolation:
 ```
 MET_HINTERP                    : 1  
 ```
-
-⋅⋅⋅1 -- bilinear interpolation (default)
-
-⋅⋅⋅0 -- nearest neighbor
+* 1 -- bilinear interpolation (default)
+* 0 -- nearest neighbor
 
 Specify if running model only or data assimilation:
 ```
 LAND_ASSIM                     : NO
 ```
-
-⋅⋅⋅NO  -- model only   (DEFAULT; with --runmodel option)
-
-⋅⋅⋅YES -- assimilation (without --runmodel option)
+* NO  -- model only   (DEFAULT; with --runmodel option)
+* YES -- assimilation (without --runmodel option)
 
 Version of assorted Catchment/snow model parameters:
 ```
@@ -146,13 +126,13 @@ NOTE: Beginning with GEOSldas_m4-17_7, *LAND_PARAMS* replaces the *LAND_UPD* com
 
 Job segments Length:
 
-⋅⋅⋅Specify period between output of restart files. Default is the entire simulation period (END_DATE minus BEG_DATE). Format: yyyymmdd hhmmss
+* Specify period between output of restart files. Default is the entire simulation period (END_DATE minus BEG_DATE). Format: yyyymmdd hhmmss
 
 `JOB_SGMT                     : 00000100 000000`
 
 Job segments Number:
 
-⋅⋅⋅One lenkf.j job simulates NUM_SGMT*JOB_SGMT time, then re-submits itself, so (NUM_SGMT*JOB_SGMT) should be done within the 12 hour CPU time limit (at NCCS). Low values for NUM_SGMT are recommended for run-time and storage efficiency. Default is 1.
+* One lenkf.j job simulates NUM_SGMT*JOB_SGMT time, then re-submits itself, so (NUM_SGMT*JOB_SGMT) should be done within the 12 hour CPU time limit (at NCCS). Low values for NUM_SGMT are recommended for run-time and storage efficiency. Default is 1.
 
 `NUM_SGMT                     : 12`
 
@@ -169,12 +149,12 @@ MAPL_ENABLE_BOOTSTRAP          : YES        (For MAPL_RestartOptional)
 VEGDYN_INTERNAL_RESTART_TYPE   : binary     (Vegedyn default file type)
 CATCH_INTERNAL_RESTART_TYPE    : pnc4       (Catchment default file type)
 CATCH_INTERNAL_CHECKPOINT_TYPE : pnc4
-SURFLAY                        : 50.0      (SURFLAY)
+SURFLAY                        : 50.0       (SURFLAY)
 ```
 In resource file for surface parameters, **jointly** used by the GCM and GEOSldas. Many of the parameter options described in `YOUR_expinp.txt` may **NOT** work as intended, or at all. Choosing values other than the suggested defaults is **NOT** recommended for general users. Some of options are for surface layer turbulence scheme, thickness of surface layer for soil moisture, version of assorted Catchment/snow model parameters, formulation for turbulent roughness length, runoff from large-scale and convective storms, ASCAT-derived turbulent roughness length and Prescribe interannually varying LAI, VISDF, and NIRDF from MODIS V006.
 
 Other availabe options can be found for:
-⋅⋅⋅GOSWIM aerosol deposition on surface snow 
-⋅⋅⋅Irrigation model  
-⋅⋅⋅River routing model (RRM)
-⋅⋅⋅CatchCN-specific parameters 
+* GOSWIM aerosol deposition on surface snow 
+* Irrigation model  
+* River routing model (RRM)
+* CatchCN-specific parameters 

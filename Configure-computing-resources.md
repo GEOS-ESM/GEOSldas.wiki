@@ -1,12 +1,9 @@
-## Computing Resources setup file
-
-Up-to-date version of ([README.md](https://github.com/GEOS-ESM/GEOSldas/blob/main/README.md)) is on the **develop** branch. In this file you will find steps on how to create `YOUR_batinp.txt` file. 
-
-Next step is editing the file.
+Up-to-date version of ([README.md](https://github.com/GEOS-ESM/GEOSldas/blob/main/README.md)) is on the **develop** branch. In this file you will find steps on how to create resource files from `ldas_setup`, in this case `YOUR_batinp.txt` file. 
 
 ```
 ./ldas_setup sample –-batinp> YOUR_batinp.txt
 ```
+Edit these sample files following the examples and comments here or within the sample files.
 
 **REQUIRED inputs**
 ```

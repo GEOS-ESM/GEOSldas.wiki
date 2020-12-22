@@ -1,4 +1,4 @@
-## For new users; first time setup
+## First time GIT setup
 
 Developers who are going to make code changes in GEOSldas need a GitHub account. 
 

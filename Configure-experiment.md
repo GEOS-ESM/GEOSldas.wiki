@@ -1,4 +1,4 @@
-## Configure experiment
+## Experiment setup
 
 Edit the sample input file `YOUR_exeinp.txt` created by the following command:
 

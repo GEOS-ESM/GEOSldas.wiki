@@ -1,6 +1,8 @@
 ## Experiment setup
 
-Edit the sample input file `YOUR_exeinp.txt` created by the following command:
+Up-to-date version of ([README.md](https://github.com/GEOS-ESM/GEOSldas/blob/main/README.md)) is on the **develop** branch. In this file you will find steps on how to create `YOUR_expinp.txt` file.
+
+Next step is editing the file.
 
 ```
   ./ldas_setup sample –-exeinp> YOUR_exeinp.txt
@@ -61,10 +63,10 @@ LSM_CHOICE                     : 1
 ```
 Domain definition:
 ```
-MINLON                         : -180.
+MINLON                         :-180.
 MAXLON                         : 180.
 MINLAT                         : -90.
-MAXLAT                         : 90.
+MAXLAT                         :  90.
 ```
 
 ```

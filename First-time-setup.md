@@ -1,5 +1,3 @@
-## First time GIT setup
-
 Developers who are going to make code changes in GEOSldas need a GitHub account. 
 
 Basic steps for creating an account can be found at  https://github.com.  After putting in username, email and password, the developer GitHub account will be created. We recommend that NASA developers use their NASA email and AUDID as their username, but this is not required.  Add nessesary information to the .gitconfig on a machine platform you are using. 

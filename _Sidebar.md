@@ -7,4 +7,4 @@
 * [Configure Resources](https://github.com/GEOS-ESM/GEOSldas/wiki/Configure-computing-resources)
 * [Configure Experiment](https://github.com/GEOS-ESM/GEOSldas/wiki/Configure-experiment)
 * [Graphic Debugger](https://github.com/GEOS-ESM/GEOSldas/wiki/Graphic-debugger-tools)
-* [Run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/wiki/Run-GEOSldas.md)
+* [Run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/wiki/Run-GEOSldas)

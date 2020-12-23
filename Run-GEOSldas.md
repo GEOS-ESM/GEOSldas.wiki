@@ -4,7 +4,7 @@ YOUR_EXPDIR/EXP_ID/run/sbatch lenkf.j
 ```
 Note that` lenkf.j` itself is executable.  Users can launch it directly using the command `./lenkf.j` in interactive mode (see debugger instructions below on how to get compute nodes using **xalloc**).
 
-####How does `lenkf.j` work?
+#### How does `lenkf.j` work?
 ```
 TSTEPS_PER_SGMT = JOB_SGMT (in seconds) / HEARTBEAT_DT
 ```
@@ -18,23 +18,23 @@ TSTEPS_PER_SGMT = JOB_SGMT (in seconds) / HEARTBEAT_DT
 
 5) After `(NUM_SGMT*JOB_SGTMT)`, `lenkf.j` re-submits itself and repeats from step 1 until the END_DATE.
 
-####Some often asked questions and answers:
+#### Some often asked questions and answers:
 
-#####What if an NCCS downtime or some other reason kills my job before the simulation is complete?
+##### What if an NCCS downtime or some other reason kills my job before the simulation is complete?
 
 Go to `YOUR_EXPDIR/EXP_ID/run/` and verify that `cap_restart` matches the time stamp in the link `../input/restart/catch_internal_rst`, then run `sbatch lenkf.j`
 
-#####What if I decide to extend the simulation beyond the initially set END_DATE?
+##### What if I decide to extend the simulation beyond the initially set END_DATE?
 
 Go to `YOUR_EXPDIR/EXP_ID/run`, change END_DATE in `CAP.rc` and run `sbatch lenkf.j`
 
-#####Can I change the ntasks after ldas_setup?
+##### Can I change the ntasks after ldas_setup?
 
 Yes. Change the following line in `lenkf.j`
 ```
 #SBATCH --ntasks=xxx
 ```
-#####How are `JOB_SGMT` and `NUM_SGMT` set to make the run efficient?  
+##### How are `JOB_SGMT` and `NUM_SGMT` set to make the run efficient?  
 
 The table below lists an example for a Catchment simulation on the M36 global domain with two default **HISTORY** collections of daily output using 56 processors. The two experiments are identical except that Exp_A writes monthly restarts, and Exp_B writes daily restarts. The results illustrate that it is not efficient to write many restarts within a single 12-hour NCCS job window. The job runs most efficiently when `NUM_SGMT=1` and `JOB_SGMT` is such that one `GEOSldas.x` job (for the period `NUM_SGMT*JOB_SGMT`) finishes within 12 hours of wall time. Note that restarts (especially the carbon restarts needed for CatchmentCN) are large files. If only some restart variables are needed for later analysis, users should create a custom file collection using the `HISTORY.rc` functionality.
 

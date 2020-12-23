@@ -151,10 +151,16 @@ CATCH_INTERNAL_RESTART_TYPE    : pnc4       (Catchment default file type)
 CATCH_INTERNAL_CHECKPOINT_TYPE : pnc4
 SURFLAY                        : 50.0       (SURFLAY)
 ```
-In resource file for surface parameters, **jointly** used by the GCM and GEOSldas. Many of the parameter options described in `YOUR_expinp.txt` may **NOT** work as intended, or at all. Choosing values other than the suggested defaults is **NOT** recommended for general users. Some of options are for surface layer turbulence scheme, thickness of surface layer for soil moisture, version of assorted Catchment/snow model parameters, formulation for turbulent roughness length, runoff from large-scale and convective storms, ASCAT-derived turbulent roughness length and Prescribe interannually varying LAI, VISDF, and NIRDF from MODIS V006.
+In resource file for surface parameters, **jointly** used by the GCM and GEOSldas. Many of the parameter options described in `YOUR_expinp.txt` may **NOT** work as intended, or at all. Choosing values other than the suggested defaults is **NOT** recommended for general users. 
 
 Other availabe options can be found for:
 * GOSWIM aerosol deposition on surface snow 
 * Irrigation model  
 * River routing model (RRM)
 * CatchCN-specific parameters 
+* Surface layer turbulence scheme
+* Thickness of surface layer for soil moisture
+* ASCAT-derived turbulent roughness length
+* Prescribe interannually varying LAI, VISDF, and NIRDF from MODIS V006
+* Runoff from large-scale and convective storms
+* Formulation for turbulent roughness length

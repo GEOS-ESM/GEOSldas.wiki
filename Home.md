@@ -2,7 +2,6 @@
 
 * [Protocol for GEOSldas Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests)
-* [Land Model Versions and History](https://github.com/GEOS-ESM/GEOSldas/wiki/Land-Model-Versions-and-History)
 
 ## Useful Links:
 
@@ -14,11 +13,9 @@ Note: The following links point to files or pages outside the GEOSldas Wiki.
 
 * [Surface meteorological forcing and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/blob/main/doc/README.metforcing_and_bcs.md)
 
-* [Change log](https://github.com/GEOS-ESM/GEOSldas/blob/main/doc/CHANGELOG.md)
+* [GEOSldas releases and change log](https://github.com/GEOS-ESM/GEOSldas/blob/main/doc/CHANGELOG.md)
 
-* [Tutorial (download pptx file)](https://github.com/GEOS-ESM/GEOSldas/blob/main/doc/GEOSldas-tutorial.pptx) 
-
-Note: The above links point to the GEOSldas "main" branch.  More up-to-date versions may be on the "develop" branch.
+Note: The above links point to the GEOSldas "main" branch.  There may be more up-to-date (but still experimental) versions on the "develop" branch.
 
 ### Links to GEOSgcm_GridComp Wiki:
 

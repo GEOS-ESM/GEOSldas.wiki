@@ -2,9 +2,5 @@
 
 * [Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-tests)
-* [History](https://github.com/GEOS-ESM/GEOSldas/wiki/Land-Model-Versions-and-History)
-* [New Users](https://github.com/GEOS-ESM/GEOSldas/wiki/First-time-setup)
-* [Configure Resources](https://github.com/GEOS-ESM/GEOSldas/wiki/Configure-computing-resources)
-* [Configure Experiment](https://github.com/GEOS-ESM/GEOSldas/wiki/Configure-experiment)
-* [Graphic Debugger](https://github.com/GEOS-ESM/GEOSldas/wiki/Graphic-debugger-tools)
-* [Run GEOSldas](https://github.com/GEOS-ESM/GEOSldas/wiki/Run-GEOSldas)
+* [Debugging](https://github.com/GEOS-ESM/GEOSldas/wiki/Graphic-debugger-tools)
+* [Output Specs](https://github.com/GEOS-ESM/GEOSldas/wiki/Output-specifications)

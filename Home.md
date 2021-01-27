@@ -9,7 +9,7 @@ Note: The following links point to files or pages outside the GEOSldas Wiki.
 
 ### Links to documentation files in the GEOSldas source code:
 
-* [Checkout, build, setup, and run](https://github.com/GEOS-ESM/GEOSldas/blob/main/README.md) 
+* [Checkout, build, set up (configure), and run](https://github.com/GEOS-ESM/GEOSldas/blob/main/README.md) 
 
 * [Surface meteorological forcing and boundary conditions](https://github.com/GEOS-ESM/GEOSldas/blob/main/doc/README.metforcing_and_bcs.md)
 

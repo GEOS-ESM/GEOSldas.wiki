@@ -2,6 +2,8 @@
 
 * [Protocol for GEOSldas Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests)
+* [Debugging Tools](https://github.com/GEOS-ESM/GEOSldas/wiki/Debugging-tools)
+* [Output Specifications](https://github.com/GEOS-ESM/GEOSldas/wiki/Output-specifications)
 
 ## Useful Links:
 

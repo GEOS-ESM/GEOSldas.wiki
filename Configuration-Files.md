@@ -1,5 +1,6 @@
-This document describes the specification and pre-processing of the GEOSldas configuration parameters. 
-Most of the configuration parameters that are used during the execution of `GEOSldas.x` are echoed in the GEOSldas output log files `./rc_out/Y*/M*/*_log*`.
+This document describes the files involved in the specification and pre-processing of the GEOSldas configuration parameters. 
+
+Note that the values of the configuration parameters that are used during the execution of `GEOSldas.x` are written into the GEOSldas log file (`./output/*/rc_out/Y*/M*/*.ldas_log.*.txt`).
 
 ---
 ### `"exeinp"` and `"batinp"` files

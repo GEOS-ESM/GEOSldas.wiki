@@ -1,6 +1,6 @@
 ### Introduction
 
-The LDAS Nightly Tests are a set of short, self-contained `GEOSldas` runs that mimic important applications (e..g., the SMAP L4_SM).  
+The LDAS Nightly Tests are a set of short, self-contained `GEOSldas` runs that mimic important applications (e..g., the SMAP L4_SM).  The tests are implemented at NCCS only.
 
 **Objective**:  If at all possible, the modified and original source code should generate test run output that is binary identical. If so, the modifications are considered "zero-diff" ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-Pull-requests)).
 
@@ -19,7 +19,7 @@ Suppose you have updates on one or both of two branches:
 
 Make sure `b_mygeosldas` and/or `b_mygcmgridcomp` have been pushed to GitHub.
 
-If your modifications _only_ impact `GEOSldas`, make sure `GEOSldas/components.yaml` is pointed to the develop branch of `GEOSgcm_GridComp`.
+If your modifications _only_ impact `GEOSldas`, make sure `GEOSldas/components.yaml` is pointed to the "develop" branch of `GEOSgcm_GridComp`.
 
 If your modifications _only_ impact `GEOSgcm_GridComp`:
 1. Create a new `GEOSldas` branch `b_mygeosldas` off the `develop` branch.
@@ -34,7 +34,7 @@ branch = b_mygcmgridcomp
 
 ### Step 2: Run Test Script
 
-Make sure `nccmp` is in your PATH.  (At NCCS, use `module load nccmp/1.8.6.5`.)
+Make sure `nccmp` is in your PATH.  (At NCCS, use the ["module" command](https://www.nccs.nasa.gov/nccs-users/instructional/using-discover/miscellaneous/using-modules) to "load" a recent version.)
 
 Then run the following commands:
 ```script
@@ -51,7 +51,7 @@ The `-t` arguments specify the specific set of tests that must be conducted by d
 
 ### Test results
 
-Upon completion, the script will send an email with a summary of the test results.  A typical test summary is shown here: 
+Upon completion, the script will send an email to the address specified above with a summary of the test results.  A typical test summary is shown here: 
 
 ```script
 Full Log File: /discover/nobackup/[username]/GEOSldas_nightly/logs/LDAS/[YYYY-MM-DD]/log.[HH:MM:SS]

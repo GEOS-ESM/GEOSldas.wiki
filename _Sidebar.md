@@ -1,4 +1,4 @@
-[GEOSldas Home](https://github.com/GEOS-ESM/GEOSldas/wiki/)
+[GEOSldas Wiki Home](https://github.com/GEOS-ESM/GEOSldas/wiki/)
 
 * [Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-tests)

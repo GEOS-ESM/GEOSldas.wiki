@@ -4,6 +4,6 @@
 * [Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-tests)
 * [Debugging Tools](https://github.com/GEOS-ESM/GEOSldas/wiki/Debugging-tools)
 * [Aggressive Optimization](https://github.com/GEOS-ESM/GEOSldas/wiki/Aggressive-optimization)
-* [v17.9.x Workarounds on Discover](https://github.com/GEOS-ESM/GEOSldas/wiki/Running-GEOSldas-tags-v17.9.6-and-older-on-Discover)
+* [v17.9.x Workarounds on Discover](https://github.com/GEOS-ESM/GEOSldas/wiki/Running-GEOSldas-v17.9.x-on-Discover)
 
 

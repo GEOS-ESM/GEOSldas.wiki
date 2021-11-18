@@ -8,6 +8,6 @@ The NCCS/Discover system updates applied on 10 Nov 2021 cause runtime failures o
 
 **or**
 
-3. Add `#SBATCH --constraint=sky` to request Skylake nodes.  Note that each Skylake node has 40 processors.  If you are adapting from a Haswell configuration, different inputs for `--nodes` and `--ntasks-per-node` may be more efficient, as long as the total number of tasks (=nodes*ntasks-per-node) remains unchanged and matches the existing domain decomposition (IMS.rc or JMS.rc).  This work-around is generally **not zero-diff** for GEOSldas.
+3. Add `#SBATCH --constraint=sky` to request Skylake nodes.  Note that each Skylake node has 40 processors.  If you are adapting from a Haswell configuration, different inputs for `--nodes` and `--ntasks-per-node` may be more efficient, as long as the total number of tasks (=nodes*ntasks-per-node) remains unchanged and matches the existing domain decomposition (IMS.rc or JMS.rc).  This work-around is generally **not zero-diff** for GEOSldas when there are changes in the layout of the nodes and the number of processors per node.
 
 **Only one of these work-arounds is needed.**  Testing so far suggests that the work-around can be implemented at **run** time.  There is no need to recompile or re-run `ldas_setup`. 

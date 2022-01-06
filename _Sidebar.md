@@ -5,6 +5,6 @@
 * [Debugging Tools](https://github.com/GEOS-ESM/GEOSldas/wiki/Debugging-tools)
 * [Aggressive Optimization](https://github.com/GEOS-ESM/GEOSldas/wiki/Aggressive-optimization)
 * [v17.9.x Workarounds on Discover](https://github.com/GEOS-ESM/GEOSldas/wiki/Running-GEOSldas-v17.9.x-on-Discover)
-* [Semantic Versioning](https://github.com/GEOS-ESM/GEOSldas/wiki/Semantic-Versioning)
+* [Versioning of GEOSldas Releases](https://github.com/GEOS-ESM/GEOSldas/wiki/Versioning-of-GEOSldas-Releases)
 
 

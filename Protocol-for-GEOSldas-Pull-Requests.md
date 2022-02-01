@@ -9,7 +9,9 @@ A key piece of information is whether source code modifications reproduce binary
 ***
 ### Step 1:  Open GitHub "_issue(s)_" 
 
-Open a GitHub "_issue_" (not necessary for [trivial changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes)).  This is to ensure communication across the GEOSldas team and coordination with the GCM developers.  Be aware that some features or fixes may have to wait while other priorities are addressed in the main development stream.
+[_Skip this step for [trivial changes](https://github.com/GEOS-ESM/GEOSldas/wiki/Trivial-changes) or if asked by the GEOSldas team lead to open a pull request._]
+
+Open a GitHub "_issue_" to ensure communication across the GEOSldas team and coordination with the GCM developers.  Be aware that some features or fixes may have to wait while other priorities are addressed in the main development stream.
 
 a) In the `GEOSldas` repository, open a GitHub "_issue_" (i.e., **not** a "_pull request_"):
 * Describe the planned feature, bug fix, or other change.  
@@ -68,7 +70,7 @@ If your changes are **not** zero-diff, _never assume_ that they are ok.  Such ch
 Create matching pull requests for the `GEOSldas` and `GEOSgcm_GridComp` repositories.  The latter pull request is needed only if your changes impact `GEOSgcm_GridComp`.
 
 * It is good practice to start with a **draft** pull request (see drawdown option provided with green button on 2nd page in the process).
-* Reference the "_issue_" number (created in Step 1 above).
+* Reference the "_issue_" number (if created in Step 1 above).
 * If needed, add comments expanding on the original description of the "_issue_".
 * Affix appropriate labels.  **Must** indicate whether "0-diff" or "not 0-diff".  
 

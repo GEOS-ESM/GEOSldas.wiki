@@ -2,7 +2,11 @@
 
 The LDAS Nightly Tests are a set of short, self-contained `GEOSldas` runs that mimic important applications (e..g., the SMAP L4_SM).  The tests are implemented at NCCS only.
 
-**Objective**:  If at all possible, the modified and original source code should generate test run output that is binary identical. If so, the modifications are considered "zero-diff" ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-Pull-requests)).
+**Objectives**:  
+
+1. For GEOSldas development, the modified and original source code should generate test run output that is binary identical, if at all possible. If so, the modifications are considered "zero-diff" ([see Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-Pull-requests)).  
+
+2. The test runs provide examples of GEOSldas configurations (skip to Step 2 below).
 
 **Any changes in the** `GEOSldas` **or** `GEOSgcm_GridComp` **repositories must be tested** because `GEOSldas` includes the `GEOSgcm_GridComp` repository via `GEOSldas/components.yaml`.
 
@@ -42,12 +46,14 @@ cd /discover/home/mathomp4/SI_Team/scripts/systest/
 
 ./LDAS_Nightly_Cron.csh -b [branch] -e [email] -s [sponsor] -t conus -t global -t globalcs -t globalcnclm4  
 ```
-where `[branch]` is your `GEOSldas` branch name (e.g., `b_mygeosldas`), 
+where `[branch]` is your `GEOSldas` branch (e.g., `b_mygeosldas`), 
 `[email]` is your email address, and 
 `[sponsor]` is your NCCS sponsor code (e.g., `g0610`).
 The `-t` arguments specify the specific set of tests that must be conducted by developers (see below for details).
 
-(The `LDAS_Nightly_Cron.csh` script can be executed with a subset of these tests, but `-t conus` **must always** be selected as the **first** test because the script re-uses the checkout and build generated during the "conus" test.)
+IMPORTANT: The `LDAS_Nightly_Cron.csh` script can be executed with a subset of these tests, but `-t conus` **must always** be selected as the **first** test because the script re-uses the checkout and build generated during the "conus" test.
+
+To generate **GEOSldas sample configurations**, specify `develop` or a tag/release name as your `[branch]`.  The tests are maintained to work and "pass" for the develop branch.  For an older tag/release, the tests may "fail" the comparison if there were non-zero-diff changes or not work at all if configuration details have changed.  There may also be short periods when the tests fail the output comparison even for `develop` or do not work at all. 
 
 ### Test results
 

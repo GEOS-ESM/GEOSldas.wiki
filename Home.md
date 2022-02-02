@@ -1,5 +1,6 @@
 ## Content:
 
+* [What To Do If GEOSldas Does Not Run](https://github.com/GEOS-ESM/GEOSldas/wiki/What-To-Do-When-GEOSldas-Does-Not-Run)
 * [Protocol for GEOSldas Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests)
 * [Debugging Tools](https://github.com/GEOS-ESM/GEOSldas/wiki/Debugging-tools)

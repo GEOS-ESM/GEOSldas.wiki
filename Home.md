@@ -28,6 +28,8 @@ Note: The above links point to the GEOSldas "main" branch.  There may be more up
 
 ### Links to GEOSgcm_GridComp Wiki:
 
+* [Boundary conditions](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Surface-Boundary-Conditions-and-Tile-Spaces-(make_bcs))
+
 * [Resolving conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)
 
 ### Links to mepo Wiki: A tool to manage Multiple git rEPOsitories

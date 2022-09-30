@@ -44,7 +44,7 @@ Then run the following commands:
 ```script
 cd /discover/home/mathomp4/SI_Team/scripts/systest/
 
-./LDAS_Nightly_Cron.csh -b [branch] -e [email] -s [sponsor] -t conus -t global -t globalcs -t globalcnclm4  
+./LDAS_Nightly_Cron.csh -b [branch] -e [email] -s [sponsor] -t conus -t global -t globalcs -t globalcnclm4 -t globalcnclm45 
 ```
 where `[branch]` is your `GEOSldas` branch (e.g., `b_mygeosldas`), 
 `[email]` is your email address, and 

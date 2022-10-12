@@ -11,11 +11,11 @@
 
 Use the ["module" command](https://www.nccs.nasa.gov/nccs-users/instructional/using-discover/miscellaneous/using-modules) to "load" a recent version of the [available debugging tools](https://www.nccs.nasa.gov/nccs-users/instructional/using-discover/monitoring-optimization/debugging-tools).
 
-To use debugging tools at NCCS, you need to be on an interactive compute node, which can be obtained with the following command:
+To use debugging tools **at NCCS, you need to be on an interactive compute node**, which can be obtained with the following command:
 ```
 xalloc --ntasks=28 --time=01:00:00 --account=[NCCS_COMPUTATIONAL_PROJECT_NUMBER]
 ```
 
-Configure the debugging run following the [instructions](https://www.nccs.nasa.gov/nccs-users/instructional/using-discover/monitoring-optimization/debugging-tools) for MPI.  GEOSldas uses "OpenMPI".
+Configure the debugging run following the [instructions](https://www.nccs.nasa.gov/nccs-users/instructional/using-discover/monitoring-optimization/debugging-tools) for MPI.  In the debugging tool, select the MPI stack that is encoded in the `./install-Debug/bin/g5_modules` script.  
 
 Note: Debuggers may run out of licenses if too many processors are used; 28 processors are recommended.

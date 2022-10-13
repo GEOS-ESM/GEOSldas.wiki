@@ -2,11 +2,9 @@
 
 1) Compile GEOSldas for debugging:  `parallel_build.csh -debug`.  This will build GEOSldas in `./build-Debug/` and install into `./install-Debug/`. 
 
-2) Follow the [README.md](https://github.com/GEOS-ESM/GEOSldas/blob/main/README.md) instructions to set up and run the experiment _**except**_ for the final step (i.e., do **_not_** run `sbatch lenkf.j`).  Instead, execute `lenkf.j -debug`, which will complete some preprocessing and then stop at the point where `GEOSldas.x` would normally be run. 
+2) Follow the [README.md](https://github.com/GEOS-ESM/GEOSldas/blob/main/README.md) instructions to set up and run the experiment _**except**_ for the final step (i.e., do **_not_** run `sbatch lenkf.j`).  Instead, execute `./lenkf.j -debug`, which would load and launch totalview 
 
-3) Launch the debugging tool, e.g., `totalview [PATH]/GEOSldas.x`, using the `GEOSldas.x` executable from the `-debug` install directory of step 1.  
-
-4) Configure the debugger options, e.g., select the MPI stack that is encoded in the `./install-Debug/bin/g5_modules` script. 
+3) After totalview is launched, it prompts a window asking "what would you like to debug?". Choose "a new parallel program". Then you would be asked to select parallel system setting. Choose "intel MPI-Hydra" and Fill in the number of processors you want. The next window would ask to pick the executable, which is GEOSldas.x in the install-Debug/bin directory ( or the linked build/bin directory)  
 
 
 ### NCCS Users:

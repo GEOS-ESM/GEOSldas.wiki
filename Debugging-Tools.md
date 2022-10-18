@@ -15,7 +15,7 @@ Note that the above instructions include setting up a new experiment.  If you wa
 
 This section provides more detailed but NCCS-specific instructions for Steps 3 and 4 using Totalview.
 
-To use debugging tools **at NCCS, you must be on an interactive compute node**, which can be obtained with the following command:
+To use debugging tools **at NCCS, you must be on an interactive compute node**, which can be obtained with the following sample command:
 ```
 xalloc --ntasks=28 --time=01:00:00 --account=[NCCS_COMPUTATIONAL_PROJECT_NUMBER]
 ```
@@ -34,11 +34,12 @@ where `[SCRATCHDIR]` is the experiment's scratch directory and `[PATH]` points t
 This will open two Totalview windows.  Click on the larger Totalview window (displaying source code) and press `Ctrl-A` to open the "Startup Parameters" window.  (Alternatively, the "Startup Parameters" window can be selected from the "Process" tab.)  
 
 Use the tabs in the "Startup Parameters" window to edit/verify the Totalview configuration.  
-For "Parallel" debugging, the selected MPI stack must be consistent with the compiler and MPI stack encoded in the `./install-Debug/bin/g5_modules` script.  
-As of October 2022, `Intel MPI-Hydra` is consistent with the Intel compiler selected in `g5_modules`.
-
-Debuggers may run out of licenses if too many processors are used; 28 processors are recommended.
+For "Parallel" debugging:
+* The number of tasks must match that in lenkf.j.
+* The selected MPI stack must be consistent with the compiler and MPI stack encoded in the `./install-Debug/bin/g5_modules` script.  As of October 2022, `Intel MPI-Hydra` is consistent with the Intel compiler selected in `g5_modules`.
 
 Users should also refer to the following NCCS documentation: 
 * [available debugging tools and configuration instructions](https://www.nccs.nasa.gov/nccs-users/instructional/using-discover/monitoring-optimization/debugging-tools)
 * ["module" command](https://www.nccs.nasa.gov/nccs-users/instructional/using-discover/miscellaneous/using-modules) 
+
+Note: Debuggers may run out of licenses if too many processors are used; 28 processors are recommended.

@@ -7,7 +7,8 @@ a)	Please follow the instructions “[How to build GEOS ADAS](https://github.com
 b)	Before parallel build, modify Components.yaml:
                         GEOSgcm_GridComp  
           tag: ladas-v1.12.4.1
-       note: this edit will not be necessary when GEOS ADAS moves to GEOSgcm_GridComp  v1_14.0 or later. 
+
+       note: this edit will not be necessary when GEOS ADAS moves to GEOSgcm_GridComp  v1.14.0 or later. 
 
 2.	Building GEOS LDAS 
        Please follow the instructions “[How to build GEOS LDAS](https://github.com/GEOS-ESM/GEOSldas#how-to-build-geosldas)”

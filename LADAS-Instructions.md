@@ -1,12 +1,12 @@
 The LADAS is configured as an atmospheric land coupled data assimilation based on GEOS ADAS and GEOS LDAS.   Two DA systems are built and setup separately. The overall workflow for a LADAS experiment is managed by GEOS ADAS scripts. The coupling between two systems is achieved via script communication and file exchange.  
-As of the date (July 2022) the LADAS is built with GEOS ADAS  [GEOSadas-5_29_4](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5_29_4)  and GEOS LDAS  [v17.11.1](https://github.com/GEOS-ESM/GEOSldas/releases/tag/v17.11.1)
+As of the date (December 2022) the LADAS is built with GEOS ADAS  [GEOSadas-5.29.5-p2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.29.5-p2)  and GEOS LDAS  [v17.11.1](https://github.com/GEOS-ESM/GEOSldas/releases/tag/v17.11.1)
 
 
 1.	 Building GEOS ADAS 
 a)	Please follow the instructions “[How to build GEOS ADAS](https://github.com/GEOS-ESM/GEOSadas#how-to-build-geos-adas)”
 b)	Before parallel build, modify Components.yaml:
                         GEOSgcm_GridComp  
-          tag: ladas_rt1_12_4_tskinice
+          tag: ladas-v1.12.4.1
        note: this edit will not be necessary when GEOS ADAS moves to GEOSgcm_GridComp  v1_14.0 or later. 
 
 2.	Building GEOS LDAS 

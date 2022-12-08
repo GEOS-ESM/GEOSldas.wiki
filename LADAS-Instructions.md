@@ -60,4 +60,4 @@ Submit g5das.j in $FVHOME/ run/ to start the coupled das cycling
 7.	Handling crashes and resuming cycles  
 a)	If crash occurs in ADAS components, please following the instructions “Handling Crashes“ and “FAQ“ in [Todling and El Akkraoui (2019)](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf)  
 b)	If crash occurs in LDAS components, please following the instructions “[What to Do When GEOSldas Does not Run](https://github.com/GEOS-ESM/GEOSldas/wiki/What-To-Do-When-GEOSldas-Does-Not-Run)” 
-c)	Before resuming a cycle, check and make sure that ADAS and LDAS cycle date/time are in sync.
+c)	Before resuming a cycle, check and make sure that ADAS and LDAS cycle date/time are in sync. A script "rewind_ldas.csh"  in LDAS repository can be used to rewind LDAS to the restart date/time in sync with that of ADAS. 

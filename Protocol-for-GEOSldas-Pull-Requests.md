@@ -65,23 +65,26 @@ If your changes are **not** zero-diff, _never assume_ that they are ok.  Such ch
 
 
 ***
-### Step 4:  Create pull request(s)
+### Step 4:  Create (draft) pull request(s)
 
-Create matching pull requests for the `GEOSldas` and `GEOSgcm_GridComp` repositories.  The latter pull request is needed only if your changes impact `GEOSgcm_GridComp`.
+Create matching **draft** pull requests for the `GEOSldas` and `GEOSgcm_GridComp` repositories.  The latter pull request is needed only if your changes impact `GEOSgcm_GridComp`.
 
-* It is good practice to start with a **draft** pull request (see drawdown option provided with green button on 2nd page in the process).
-* Reference the "_issue_" number (if created in Step 1 above).
-* If needed, add comments expanding on the original description of the "_issue_".
+* Create a **draft** pull request (see drawdown option provided with green button on 2nd page in the process).  
+* Use a descriptive title (not the branch name).
+* Add comments about the problem and solution (or refer to the description of the linked "_issue_", if created in Step 1 above).
 * Affix appropriate labels.  **Must** indicate whether "0-diff" or "not 0-diff".  
+* Make sure the pull request points to the `develop` branch as the base.  
+* If the pull request is contingent upon other pull requests, affix the label _"Contingent - Do Not Approve"_.
 
-Check for merge conflicts.  If any, [resolve conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts), `commit` again, and `push` to GitHub.
+These steps can all be edited after the pull request has been created.  Do **not** create a new pull request if something needs changing.  
 
-**IMPORTANT: Mark pull request(s) as "ready for review" _only_ if all of the above steps have been completed.**
+Check for merge conflicts.  If any, [resolve conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts), `commit` your branch again, and `push` to GitHub.  Note that merge conflicts may be caused by the pull request mistakenly pointing to the `main` branch.
+
 
 ***
 ### Additional considerations
 
-* Feel free to create a **draft** pull request at any time during the above process.  **Draft** pull requests provide a forum for discussion and development.  At the same time, the gatekeepers know not to worry about merging.  It is helpful to affix the label _"Contingent - Do Not Approve"_ until the pull request is ready for review.
+* **Draft** pull requests provide a forum for discussion and development.  At the same time, the gatekeepers know not to worry about merging.  Change the status to "ready for review" only when the gatekeepers should get involved, that is, after full testing and approval by the science developers and code owners.
 
 * The head of the `develop` branch may have changed by the time the `GEOSgcm_GridComp` and `GEOSldas` gatekeepers are ready to merge your pull request.  Usually this will not affect zero-diff changes, but you may be asked to merge the latest `develop` branch into your branch again and repeat the verification steps above.
 

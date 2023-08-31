@@ -1,4 +1,4 @@
-_**This option should be used with caution, and simulation results must be verified carefully.**_
+_**For science experiments and production runs (such as SMAP L4_SM), aggressive optimization is recommended.**_
 
 Aggressive optimization results in faster execution of `GEOSldas.x`, but the simulation results are _**not zero-diff**_ vs. regular optimization or across different MPI layouts.  
 

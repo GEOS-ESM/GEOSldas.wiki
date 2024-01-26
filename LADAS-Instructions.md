@@ -53,7 +53,7 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
                                                    ..., 
                                                   ‘catch_progn_incr0032’
                                                                                          
-            See a set of examples HISTORY.rc in       GEOSldas/src/Applications/LDAS_App/sample_configure_files/LADAS/
+            See a set of examples HISTORY.rc in  GEOSldas/src/Applications/LDAS_App/sample_configure_files/LADAS/
 
 5.	Checking consistencies in the experiment directories: 
 

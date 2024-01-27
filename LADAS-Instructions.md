@@ -39,9 +39,9 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
      
       Please follow the instructions “[How to Set Up ( Configure) and Run GEOSldas](https://github.com/GEOS-ESM/GEOSldas#how-to-set-up-configure-and-run-geosldas)”
 
-        (a) Two LDAS experiments need to be setup for coupling to Hy4dEnVar ADAS 
+          (a) Two LDAS experiments need to be setup for coupling to Hy4dEnVar ADAS 
 
-        (b) to edit YOUR_expinp.txt, use the following examples as guidance:
+          (b) to edit YOUR_expinp.txt, use the following examples as guidance:
 
              GEOSldas/src/Applications/LDAS_App/sample_configure_files/LADAS/expinp.txt.Hy4dEnVar.central and expinp.txt.Hy4dEnVar.atmens 
 
@@ -58,13 +58,13 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
 5.	Checking consistencies in the experiment directories: 
 
     
-           (a) Starting date/time are same in ADAS recycle/rst time tag and LDAS/run/cap_restart 
+          (a) Starting date/time are same in ADAS recycle/rst time tag and LDAS/run/cap_restart 
 
-           (b) ADAS home directory is stated (as ADAS setup results) in LDAS run script 
+          (b) ADAS home directory is stated (as ADAS setup results) in LDAS run script 
 
-           (c) LDAS home directories are stated (as LDAS setup results) in ADAS run script
+          (c) LDAS home directories are stated (as LDAS setup results) in ADAS run script
  
-           (d) Model resolutions are same in ADAS central vs. LDAS central, and ADAS atmens vs. LDAS atmens 
+          (d) Model resolutions are same in ADAS central vs. LDAS central, and ADAS atmens vs. LDAS atmens 
 
 
 6.	Running LADAS: 

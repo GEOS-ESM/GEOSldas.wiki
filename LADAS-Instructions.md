@@ -43,7 +43,7 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
 
           (b) to edit YOUR_expinp.txt, use the following examples as guidance:
 
-             GEOSldas/src/Applications/LDAS_App/sample_configure_files/LADAS/expinp.txt.Hy4dEnVar.central and expinp.txt.Hy4dEnVar.atmens 
+             GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/expinp.txt.Hy4dEnVar.central and expinp.txt.Hy4dEnVar.atmens 
 
           (c) After the ldas experiment directories are setup, edit run/HISTORY.rc to include land analysis increment collection
  

@@ -14,7 +14,7 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
 
           (a)  Please follow the fvsetup in-line prompts regarding the options to couple with GEOS LDAS
 
-          (b)  After setup, verify that coupling is turned on in all AGCM.rc tmpl: LDAS_INCR:  1                 
+          (b)  After setup, verify that coupling is turned on in all AGCM.rc.tmpl: LDAS_INCR:  1                 
 
           (c)  Edit run/HISTORY.rc.tmpl and run/atmens/HSITORY.rc.tmpl to include the collections for LDAS forcing:
 
@@ -45,7 +45,7 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
 
              GEOSldas/src/Applications/LDAS_App/sample_configure_files/LADAS/expinp.txt.Hy4dEnVar.central and expinp.txt.Hy4dEnVar.atmens 
 
-4.4.	After the ldas experiment directories are setup, edit run/HISTORY.rc to include land analysis increment collection
+          (c) After the ldas experiment directories are setup, edit run/HISTORY.rc to include land analysis increment collection
  
             for ldas coupled to adas central:     ‘catch_progn_incr’  
 

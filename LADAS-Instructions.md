@@ -2,7 +2,7 @@ The LADAS is configured as an atmospheric land coupled data assimilation based o
 As of the date (Jan. 2024) the LADAS is built with GEOS ADAS  [GEOSadas-5.30.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)  and GEOS LDAS  [v17.13.1](https://github.com/GEOS-ESM/GEOSldas/releases/tag/v17.13.1)
 
          notes: a patch (PR #265) needs to be merged to GEOSadas-5.30.2
-                a patch (PR #xxx) needs to be merged to GEOSldas v17.13.1 
+                a patch (PR #697) needs to be merged to GEOSldas v17.13.1 
 
 
 1.	 Building GEOS ADAS 

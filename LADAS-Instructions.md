@@ -67,17 +67,19 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
                  See a set of examples HISTORY.rc in  GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/ 
 
 
-5. Coping the initial cycle forcing files for the very first cycle of coupled experiment
+5. Install forcing files for the very first cycle of coupled experiment
  
        Initial cycle forcing files are required to run LDAS_central and LDAS_atmens.
        For example, if the first cycle time = 20181217 2100z, the following are required:
                 
                  $adasexp_tavg1_2d_lfo_Nx+-   20181217 2030z, 2130z, … ,20191218 0230z 
                  $adasexp_inst1_2d_lfo_Nx+-   20181217 2100z, 2200z, …, 20191218 0300z  
+        
+        These forcing outputs are in CS grid corresponding to that of coupled experiment (central & atmens).  
 
-        (a)    Copy the initial cycle forcing files to LDASHOME_central/input/met_forcing/ 
+        (a)    Copy the initial cycle central forcing files to LDASHOME_central/input/met_forcing/ 
                      
-        (b)    Copy the initial cycle ensemble forcing files to ADASHOME/atmens/ensdiag/mem*/
+        (b)    Install the initial cycle ensemble forcing files to ADASHOME/atmens/ensdiag/mem*/
  
 
 6.	Checking consistencies in the experiment directories: 

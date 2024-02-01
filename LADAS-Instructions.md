@@ -43,13 +43,6 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
 
           (d)  Edit run/silo.arc and run/mstorage.arc to include the collections for LDAS forcing (as above)
 
-          (e)  Stage LDAS forcing files for the first cycle (for example rst time = 20181217 2100z) 
-                 
-                 $adasexp_tavg1_2d_lfo_Nx+-   20181217 2030z, 2130z, … ,20191218 0230z 
-                 $adasexp_inst1_2d_lfo_Nx+-   20181217 2100z, 2200z, …, 20191218 0300z 
-                    
-                 copy the initial cycle ensemble forcing files to FVHOME/atmens/ensdiag/mem*/  
-                     
 
 4.	Setting up GEOS LDAS for LADAS experiment: 
      
@@ -73,16 +66,21 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
                  GEOSldas/src/Applications/LDAS_App/util/config/generate_catchincr_hist.py  
                  See a set of examples HISTORY.rc in  GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/ 
 
-          (d)  Stage forcing files for the first cycle (for example rst time = 20181217 2100z) 
 
+5. Coping the initial cycle forcing files for the very first cycle of coupled experiment
+ 
+       Initial cycle forcing files are required to run LDAS_central and LDAS_atmens.
+       For example, if the first cycle time = 20181217 2100z, the following are required:
+                
                  $adasexp_tavg1_2d_lfo_Nx+-   20181217 2030z, 2130z, … ,20191218 0230z 
-                 $adasexp_inst1_2d_lfo_Nx+-   20181217 2100z, 2200z, …, 20191218 0300z 
+                 $adasexp_inst1_2d_lfo_Nx+-   20181217 2100z, 2200z, …, 20191218 0300z  
 
-                 Copy the initial cycle forcing files to the LDAS experiment coupled to ADAS central:
-                 $LDHOME/input/met_forcing/
+        (a)    Copy the initial cycle forcing files to LDASHOME_central/input/met_forcing/ 
+                     
+        (b)    Copy the initial cycle ensemble forcing files to ADASHOME/atmens/ensdiag/mem*/
+ 
 
-
-5.	Checking consistencies in the experiment directories: 
+6.	Checking consistencies in the experiment directories: 
 
 
           (a) Starting date/time are same in ADAS recycle/rst time tag and LDAS/run/cap_restart 
@@ -94,11 +92,11 @@ Please follow the instructions “[How to build GEOS ADAS](https://github.com/GE
           (d) Model resolutions are same in ADAS central vs. LDAS central, and ADAS atmens vs. LDAS atmens 
 
 
-6.	Running LADAS: 
+7.	Running LADAS: 
 
     Submit g5das.j in $FVHOME/ run/ to start the coupled das cycling 
 
-7.	Handling crashes and resuming cycles
+8.	Handling crashes and resuming cycles
   
     If crash occurs in ADAS components, please following the instructions “Handling Crashes“ and “FAQ“ in [Todling and El Akkraoui (2019)](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf) 
  

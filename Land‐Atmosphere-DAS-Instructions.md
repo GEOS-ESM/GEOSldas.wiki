@@ -1,107 +1,164 @@
-The LADAS is configured as an atmospheric land coupled data assimilation based on GEOS ADAS and GEOS LDAS.   Two DA systems are built and setup separately. The overall workflow for a LADAS experiment is managed by GEOS ADAS scripts. The coupling between two systems is achieved via script communication and file exchange.  
-As of the date (Jan. 2024) the LADAS is built with GEOS ADAS  [GEOSadas-5.30.2](https://github.com/GEOS-ESM/GEOSadas/releases/tag/GEOSadas-5.30.2)  and GEOS LDAS  [v17.13.1](https://github.com/GEOS-ESM/GEOSldas/releases/tag/v17.13.1)
+The GEOS land-atmosphere data assimilation system (LADAS) is an atmospheric data assimilation system (ADAS) with a weakly-coupled land analysis [(Reichle et al. 2023)](http://doi.org/10.1002/qj.4486). 
 
-         notes: a patch (PR #265) needs to be merged to GEOSadas-5.30.2
-                a patch (PR #697) needs to be merged to GEOSldas v17.13.1 
+This page provides an overview of how to build, set up, and run the LADAS. 
 
+The LADAS comprises the GEOS atmospheric data assimilation system (ADAS) and the GEOS land data assimilation system (LDAS), which are built and set up separately. The overall LADAS workflow is managed by the ADAS scripts. The coupling between the ADAS and the LDAS is achieved through file exchange.  
 
-1.	 Building GEOS ADAS 
-Please follow the instructions “[How to build GEOS ADAS](https://github.com/GEOS-ESM/GEOSadas#how-to-build-geos-adas)”
+### 1. Clone and Build
+
+a) For the **ADAS**, follow the instructions “[How to build GEOS ADAS](https://github.com/GEOS-ESM/GEOSadas#how-to-build-geos-adas)”.  As of January 2024, use GEOSadas tag "ADAS4LADAS_GEOSadas-5.30.3".   [TO BE CREATED!!!]
       
-2.	Building GEOS LDAS 
-       Please follow the instructions “[How to build GEOS LDAS](https://github.com/GEOS-ESM/GEOSldas#how-to-build-geosldas)”
-       
-3.	Setting up GEOS ADAS for LADAS experiment: 
+b) For the **LDAS**, follow the instructions “[How to build GEOS LDAS](https://github.com/GEOS-ESM/GEOSldas#how-to-build-geosldas)”.  As of January 2024, use GEOSldas tag "LDAS4ADAS_17.13.2".   [TO BE CREATED!!!]
 
-     Please follow the instructions “[Setting up full GEOS ADAS experiments](https://github.com/GEOS-ESM/GEOSadas/wiki/A.-Setting-up-GEOS-ADAS-experiments)" 
+### 2. Configure
 
-          (a)  Please follow the fvsetup in-line prompts regarding the options to couple with GEOS LDAS
+**a) ADAS**
 
-               Land DAS Analysis (y/n)? 
-               > y
-               Enable LDAS feedback to model y/n ?
-               > y
-               LDAS HOME = [ full path ] ? 
-               > [full path of user dir ]/[ ldas_exp_coupled_to_adas_central ] 
-               LDAS HOME for land ensemble = [ full path ] ? 
-               > [full path of user dir ]/[ ldas_exp_coupled_to_adas_atmens ] 
-          
-               
-          (b)  After setup, edit all AGCM.rc.tmpl in run/; run/atmens; and fcst/ to set:   LDAS_INCR:  1                 
+Use the general instructions on “[Setting up GEOS ADAS experiments](https://github.com/GEOS-ESM/GEOSadas/wiki/A.-Setting-up-GEOS-ADAS-experiments)" with the following additional guidance:
 
-          (c)  Edit run/HISTORY.rc.tmpl and run/atmens/HISTORY.rc.tmpl to include the collections for LDAS forcing:
+(i)  When stepping through the `fvsetup` interactive prompts, choose the following answers to couple the ADAS and the LDAS:
 
+```
+Land DAS Analysis (y/n)? 
+> y
+Enable LDAS feedback to model y/n ?
+> y
+LDAS HOME = [ full path ] ? 
+> [full path of user dir ]/[ ldas_exp_coupled_to_adas_central ] 
+LDAS HOME for land ensemble = [ full path ] ? 
+> [full path of user dir ]/[ ldas_exp_coupled_to_adas_atmens ] 
+```
+
+Note: If the ADAS will be run with a 3DVar atmospheric analysis, leave the path for the land ensemble blank.   [THIS INFO NEEDS TO BE ADDED INTO THE fvsetup PROMPT!!!]
+
+
+(ii)  After fvsetup has completed, change the resource parameter for adding the LDAS increments into the AGCM during the Corrector segment to `LDAS_INCR:  1` in the following files: 
+
+```
+run/AGCM.rc.tmpl 
+run/atmens/AGCM.rc.tmpl
+fcst/AGCM.rc.tmpl
+```
+
+The latter two files are not relevant if the ADAS is run with a 3DVar atmospheric analysis or without forecasts, respectively. 
+
+
+(iii) Edit the following HISTORY files:
+
+```
+run/HISTORY.rc.tmpl 
+run/atmens/HISTORY.rc.tmpl 
+```
+
+to include output of the following land forcing ("lfo") collections:
+
+```
                  'tavg1_2d_lfo_Nx+-'
                  'inst1_2d_lfo_Nx+-' 
+```
 
-                with the specification : 
+with the specifications: 
+
+```
                   *_2d_lfo_Nx+-.ref_date:    >>>IOBBKGD<<< , 
                   *_2d_lfo_Nx+-.ref_time:    >>>IOBBKGT<<< ,
                   *_2d_lfo_Nx+-.end_date:    >>>IOEBKGD<<< ,
                   *_2d_lfo_Nx+-.end_time:    >>>IOEBKGT<<< ,
+```
+
+[DO WE WANT TO SPECIFY THAT THESE SHOULD BE ON THE CS GRID???]
+
+This triggers the ADAS to generate the surface meteorological forcing data for the LDAS. 
+
+(iv) Edit the following files to include the collections for LDAS forcing (as above):
+
+```
+run/silo.arc and 
+run/mstorage.arc 
+```
+
+**b) LDAS**
+
+Use the general instructions on “[How to Set Up (Configure) and Run GEOSldas](https://github.com/GEOS-ESM/GEOSldas#how-to-set-up-configure-and-run-geosldas)” with the following additional guidance:
+
+(i) When the ADAS is using a Hybrid-4DEnVar atmospheric analysis, two LDAS experiments need to be configured, one that is coupled to the deterministic ("central") component and one that is coupled to the ensemble component of the Hybrid-4DEnVar ADAS.  The resolution (tile space) of each LDAS instance must match that of the corresponding ADAS instance. 
+
+(ii) When creating the `"exe"_input_files` for `ldas_setup`, the following examples provide guidance:
+
+```
+GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/expinp.txt.Hy4dEnVar.central 
+GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/expinp.txt.Hy4dEnVar.atmens 
+```
+
+(iv) Edit `run/HISTORY.rc` to include output of the Catchment model analysis increments ("catch_progn_incr") collection:
+
+```
+For the LDAS coupled to the deterministic ADAS component:     ‘catch_progn_incr’  
+
+For the LDAS coupled to the ADAS ensemble component:          ‘catch_progn_incr0001’.
+                                                              ..., 
+                                                              ‘catch_progn_incr0032’
+```
+
+The following example files can be used as guidance:
+
+```
+GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/HISTORY.rc.central 
+GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/HISTORY.rc.atmens 
+```
+
+The example file `HISTORY.rc.atmens` was created with the following python script:
+
+```
+GEOSldas/src/Applications/LDAS_App/util/config/generate_catchincr_hist.py  
+```
 
 
-          (d)  Edit run/silo.arc and run/mstorage.arc to include the collections for LDAS forcing (as above)
+### 3. Additional Setup Tasks
 
-
-4.	Setting up GEOS LDAS for LADAS experiment: 
-     
-      Please follow the instructions “[How to Set Up ( Configure) and Run GEOSldas](https://github.com/GEOS-ESM/GEOSldas#how-to-set-up-configure-and-run-geosldas)”
-
-          (a) Two LDAS experiments need to be setup for coupling to Hy4dEnVar ADAS 
-
-          (b) to edit YOUR_expinp.txt, use the following examples as guidance:
-
-             GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/expinp.txt.Hy4dEnVar.central and expinp.txt.Hy4dEnVar.atmens 
-
-          (c) After the ldas experiment directories are setup, edit run/HISTORY.rc to include land analysis increment collection
+**a) Stage initial surface meteorological forcing files**
  
-                 for ldas coupled to adas central:     ‘catch_progn_incr’  
-
-                 for ldas coupled to adas atmens:      ‘catch_progn_incr0001’.
-                                                        ..., 
-                                                       ‘catch_progn_incr0032’
-                                                                                         
-                 A HISTORY.rc containing ensemble increment outputs can be generated by a python code : 
-                 GEOSldas/src/Applications/LDAS_App/util/config/generate_catchincr_hist.py  
-                 See a set of examples HISTORY.rc in  GEOSldas/src/Applications/LDAS_App/sample_config_files/LADAS/ 
-
-
-5. Install forcing files for the very first cycle of coupled experiment
- 
-       Initial cycle forcing files are required to run LDAS_central and LDAS_atmens.
-       For example, if the first cycle time = 20181217 2100z, the following are required:
+Surface meteorological forcing files for the _**initial**_ LADAS cycle must be provided.  For example, if the initial LADAS cycle is for 20181217 0900z-1500z, the following surface meteorological forcing files are required:
                 
-                 $adasexp_tavg1_2d_lfo_Nx+-   20181217 2030z, 2130z, … ,20191218 0230z 
-                 $adasexp_inst1_2d_lfo_Nx+-   20181217 2100z, 2200z, …, 20191218 0300z  
+```
+[ADAS_EXPID]_tavg1_2d_lfo_Nx+- : 20181217 0830z, 0930z, ..., 1430z 
+[ADAS_EXPID]_inst1_2d_lfo_Nx+- : 20181217 0900z, 1000z, ..., 1500z  
+```
         
-        These forcing outputs are in CS grid corresponding to that of coupled experiment (central & atmens).  
+These files should match the specifications of the "lfo" output in the ADAS HISTORY.rc files (see above) and must be copied to into the following directories:
 
-        (a)    Copy the initial cycle central forcing files to LDASHOME_central/input/met_forcing/ 
-                     
-        (b)    Install the initial cycle ensemble forcing files to ADASHOME/atmens/ensdiag/mem*/
+```
+For the LDAS coupled to the deterministic ADAS component:     [LDASHOME_central]/input/met_forcing/  
+For the LDAS coupled to the ADAS ensemble component:          [ADASHOME]/atmens/ensdiag/mem[XXXX]/
+```
+
+Note that the asymmetry in the treatment of the surface meteorological forcing files for the deterministic (central) and ensemble components is a consequence of the different treatment of this output in the two components of the ADAS. 
+
  
+### b) Consistency checks:
 
-6.	Checking consistencies in the experiment directories: 
+(i) Ensure that the start date/time matches in the ADAS `recycle/rst` time tag and in the LDAS `run/cap_restart` file. 
 
+(ii) ADAS home directory is stated (as ADAS setup results) in LDAS run script 
 
-          (a) Starting date/time are same in ADAS recycle/rst time tag and LDAS/run/cap_restart 
-
-          (b) ADAS home directory is stated (as ADAS setup results) in LDAS run script 
-
-          (c) LDAS home directories are stated (as LDAS setup results) in ADAS run script
+(iii) LDAS home directories are stated (as LDAS setup results) in ADAS run script
  
-          (d) Model resolutions are same in ADAS central vs. LDAS central, and ADAS atmens vs. LDAS atmens 
+(iv) Model resolutions match in the deterministic component of the ADAS and the corresponding LDAS instance.  Likewise for the ensemble component of the ADAS and the corresponding LDAS instance.  
+
+(v) Number of ensemble members match in the ensemble component of the ADAS and the corresponding LDAS instance.  
 
 
-7.	Running LADAS: 
 
-    Submit g5das.j in $FVHOME/ run/ to start the coupled das cycling 
+### 4. Run LADAS 
 
-8.	Handling crashes and resuming cycles
+Execute `sbatch $FVHOME/run/g5das.j` to start the LADAS run.
+
+### 5. Handling Crashes and Resuming Cycles
   
-    If crash occurs in ADAS components, please following the instructions “Handling Crashes“ and “FAQ“ in [Todling and El Akkraoui (2019)](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf) 
+If a crash occurs in the ADAS, follow the instructions on “Handling Crashes“ and consult the “FAQ“ in [Todling and El Akkraoui (2019)](https://gmao.gsfc.nasa.gov/pubs/docs/Todling1019.pdf).
  
-    If crash occurs in LDAS components, please following the instructions “[What to Do When GEOSldas Does not Run](https://github.com/GEOS-ESM/GEOSldas/wiki/What-To-Do-When-GEOSldas-Does-Not-Run)” 
+If a crash (or clean exit) occurs in the LDAS, follow the instructions on “[What to Do When GEOSldas Does not Run](https://github.com/GEOS-ESM/GEOSldas/wiki/What-To-Do-When-GEOSldas-Does-Not-Run)”. 
     
-    Before resuming a cycle, check and make sure that ADAS and LDAS cycle date/time are in sync. A script "rewind_ldas.csh"  in LDAS repository (GEOSldas/src/Applications/LDAS_App/util/config/) can be used to rewind LDAS to the restart date/time in sync with that of ADAS. 
+Before resuming a cycle, make sure that the ADAS and LDAS start date/time values match. The script 
+`GEOSldas/src/Applications/LDAS_App/util/config/rewind_ldas.csh`
+can be used to rewind LDAS to the restart date/time of the ADAS. 

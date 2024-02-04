@@ -47,7 +47,7 @@ The latter two files are not relevant if the ADAS is run with a 3DVar atmospheri
 
 ```
 run/HISTORY.rc.tmpl 
-run/atmens/HISTORY.rc.tmpl 
+run/atmens/HISTAENS.rc.tmpl 
 ```
 
 to include output of the following land forcing ("lfo") collections:
@@ -129,7 +129,7 @@ These files should match the specifications of the "lfo" output in the ADAS HIST
 
 ```
 For the LDAS coupled to the deterministic ADAS component:     [LDASHOME_central]/input/met_forcing/  
-For the LDAS coupled to the ADAS ensemble component:          [ADASHOME]/atmens/ensdiag/mem[XXXX]/
+For the LDAS coupled to the ADAS ensemble component:          [ADASHOME]/atmens/ensdiag/mem[XXX]/
 ```
 
 Note that the asymmetry in the treatment of the surface meteorological forcing files for the deterministic (central) and ensemble components is a consequence of the different treatment of this output in the two components of the ADAS. 

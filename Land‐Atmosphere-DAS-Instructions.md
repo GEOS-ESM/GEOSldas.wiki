@@ -14,6 +14,8 @@ b) **LDAS**: Follow the instructions on “[How to build GEOS LDAS](https://gith
 
 ### 2. Configure
 
+The ADAS component needs to know about the LDAS experiment name and location, and vice versa. Prior to configuring the ADAS and LDAS components, decide on ADAS and LDAS experiment names and directories. 
+
 **a) ADAS**
 
 Use the general instructions on “[Setting up GEOS ADAS experiments](https://github.com/GEOS-ESM/GEOSadas/wiki/A.-Setting-up-GEOS-ADAS-experiments)" with the following additional guidance:

@@ -8,10 +8,9 @@ The following instructions apply when the ADAS is run in Hybrid-4DEnVar mode.  W
 
 ### 1. Clone and Build
 
-a) **ADAS**: Follow the instructions on “[How to build GEOS ADAS](https://github.com/GEOS-ESM/GEOSadas#how-to-build-geos-adas)”.  As of January 2024, use GEOSadas tag "ADAS4LADAS_GEOSadas-5.30.2".   [TO BE CREATED!!!]
+a) **ADAS**: Follow the instructions on “[How to build GEOS ADAS](https://github.com/GEOS-ESM/GEOSadas#how-to-build-geos-adas)”.  As of January 2024, use GEOSadas tag "ADAS4LADAS_GEOSadas-5.30.2".   
       
-b) **LDAS**: Follow the instructions on “[How to build GEOS LDAS](https://github.com/GEOS-ESM/GEOSldas#how-to-build-geosldas)”.  As of January 2024, use GEOSldas tag "LDAS4ADAS_17.13.1".   [TO BE CREATED!!!]
-
+b) **LDAS**: Follow the instructions on “[How to build GEOS LDAS](https://github.com/GEOS-ESM/GEOSldas#how-to-build-geosldas)”.  As of January 2024, use GEOSldas tag "LDAS4ADAS_17.13.1".   
 ### 2. Configure
 
 The ADAS component needs to know about the LDAS experiment name and location, and vice versa. Prior to configuring the ADAS and LDAS components, decide on ADAS and LDAS experiment names and directories. 

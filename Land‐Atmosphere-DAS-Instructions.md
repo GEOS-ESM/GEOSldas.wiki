@@ -104,6 +104,12 @@ For the LDAS coupled to the ADAS ensemble component:          ‘catch_progn_inc
                                                               ‘catch_progn_incr0032’
 ```
 
+Make sure that the reference time-of-day for the land analysis is centered within the land analysis windows.  E.g., when using two 3-hourly analysis windows within each 6-hourly atmospheric analysis window, the land analyses should happen at 1:30z, 4:30z, ..., 22:30z, which requires:
+
+```
+catch_progn_incr[XXXX].reftime:      013000
+```
+
 The following example files can be used as guidance:
 
 ```

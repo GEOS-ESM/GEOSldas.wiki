@@ -33,6 +33,12 @@ Note: The above links point to the GEOSldas "main" branch.  There may be more up
 
 * [Resolving conflicts](https://github.com/GEOS-ESM/GEOSgcm_GridComp/wiki/Resolving-conflicts)
 
+### Links to GEOSgcm_Util Wiki:
+
+* [How to re-map (or "re-grid") GEOS restart files](https://github.com/GEOS-ESM/GEOS_Util/wiki/remap_restarts-package).  The `remap_restarts.py` package is used in the GEOSldas setup script (`ldas_setup`). 
+
 ### Links to mepo Wiki: A tool to manage Multiple git rEPOsitories
 
 * [Home (mepo)](https://github.com/GEOS-ESM/mepo/wiki)
+
+

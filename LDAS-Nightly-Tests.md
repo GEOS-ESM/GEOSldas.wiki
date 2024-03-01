@@ -44,7 +44,7 @@ Then run the following commands:
 ```script
 cd /discover/home/mathomp4/SI_Team/scripts/systest/
 
-./LDAS_Nightly_Cron.csh -b [branch] -e [email] -s [sponsor] -t conus -t global -t globalcs -t globalcnclm4 -t globalcnclm45 
+./LDAS_Nightly_Cron.csh -b [branch] -e [email] -s [sponsor] -t conus -t global -t globalcs -t globalcnclm4 
 ```
 where `[branch]` is your `GEOSldas` branch (e.g., `b_mygeosldas`), 
 `[email]` is your email address, and 
@@ -84,7 +84,6 @@ The tests cover different aspects of the LDAS:
 * "global" is a global Catchment model simulation in the EASEv2 tile space, with the "assimilation" case testing GEOSldas as used SMAP L4_SM system.
 * "globalcs" is a global Catchment model simulation in the cube-sphere tile space.
 * "globalcnclm4" is a global CatchmentCNCLM4 model simulation in the EASEv2 tile space.
-* "globalcnclm45" is a global CatchmentCNCLM45 model simulation in the EASEv2 tile space.
 
 Additional LDAS tests with debug, aggressive, and/or GNU-compiler builds are available (see `/discover/nobackup/mathomp4/SystemTests/runs/`).
 

@@ -8,5 +8,4 @@
 * [v17.9.x Workarounds on Discover](https://github.com/GEOS-ESM/GEOSldas/wiki/Running-GEOSldas-v17.9.x-on-Discover)
 * [Versioning of GEOSldas Releases](https://github.com/GEOS-ESM/GEOSldas/wiki/Versioning-of-GEOSldas-Releases)
 * [Land-Atmosphere DAS Instructions](https://github.com/GEOS-ESM/GEOSldas/wiki/Land%E2%80%90Atmosphere-DAS-Instructions)
-
-
+* [Scaling Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Scaling-Test)

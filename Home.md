@@ -1,6 +1,7 @@
 ## Content:
 
 * [What To Do If GEOSldas Does Not Run](https://github.com/GEOS-ESM/GEOSldas/wiki/What-To-Do-When-GEOSldas-Does-Not-Run)
+* [Choosing the Number of Nodes/Processors](https://github.com/GEOS-ESM/GEOSldas/wiki/How-Many-Nodes-Processors-Should-I-Use%3F)
 * [Protocol for GEOSldas Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests)
 * [Debugging Tools](https://github.com/GEOS-ESM/GEOSldas/wiki/Debugging-tools)
@@ -8,7 +9,6 @@
 * [v17.9.x Workarounds on Discover](https://github.com/GEOS-ESM/GEOSldas/wiki/Running-GEOSldas-v17.9.x-on-Discover)
 * [Versioning of GEOSldas Releases](https://github.com/GEOS-ESM/GEOSldas/wiki/Versioning-of-GEOSldas-Releases)
 * [Land-Atmosphere DAS Instructions](https://github.com/GEOS-ESM/GEOSldas/wiki/Land%E2%80%90Atmosphere-DAS-Instructions)
-* [Scaling Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/Scaling-Test)
 
 ## Useful Links:
 

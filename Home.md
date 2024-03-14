@@ -1,7 +1,7 @@
 ## Content:
 
 * [What To Do If GEOSldas Does Not Run](https://github.com/GEOS-ESM/GEOSldas/wiki/What-To-Do-When-GEOSldas-Does-Not-Run)
-* [Choosing the Number of Nodes/Processors](https://github.com/GEOS-ESM/GEOSldas/wiki/How-Many-Nodes-Processors-Should-I-Use%3F)
+* [Choosing the Number of Nodes/Processors](https://github.com/GEOS-ESM/GEOSldas/wiki/How-Many-Nodes-and-Processors-Should-I-Use%3F)
 * [Protocol for GEOSldas Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
 * [LDAS Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-Tests)
 * [Debugging Tools](https://github.com/GEOS-ESM/GEOSldas/wiki/Debugging-tools)

@@ -18,6 +18,7 @@ The following processor layouts for global domains can serve as a rough guide fo
 |    1    |  EASEv2_M36  |    ~100k  |     cas     |    1-2    |       46       |
 |    1    |  EASEv2_M09  |  ~1,600k  |     cas     |    1-3    |       46       |
 |    1    |  EASEv2_M09  |  ~1,600k  |     mil     |    1-2    |      126       |
+|    1    |  CF90        |  ~475k    |     cas     |    2      |       46       |
 ---------------------------------------------------------------------------------
 |   24    |  EASEv2_M09  |  ~1,600k  |     cas     |    1-3    |       46       |
 |   24    |  EASEv2_M09  |  ~1,600k  |     mil     |    1-2    |      126       |

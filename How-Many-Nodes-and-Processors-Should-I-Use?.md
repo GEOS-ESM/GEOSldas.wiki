@@ -31,3 +31,5 @@ These suggestions are based on wall-time requirements for several simulations th
 ![image](https://github.com/GEOS-ESM/GEOSldas/assets/52509753/a33cbc7a-6711-4e5e-bac5-3cc0d42cf6bf)
 
 ![image](https://github.com/GEOS-ESM/GEOSldas/assets/52509753/2ad21159-07b2-45d0-97c0-55cf459cf382)
+
+![image](https://github.com/GEOS-ESM/GEOSldas/assets/52509753/68aa7e4f-0506-4278-9b62-52fecd0fa7bb)

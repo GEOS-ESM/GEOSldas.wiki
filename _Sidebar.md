@@ -3,7 +3,7 @@
 * [GEOSldas Does Not Run](https://github.com/GEOS-ESM/GEOSldas/wiki/What-To-Do-When-GEOSldas-Does-Not-Run)
 * [Choosing the Number of Nodes/Processors](https://github.com/GEOS-ESM/GEOSldas/wiki/How-Many-Nodes-and-Processors-Should-I-Use%3F)
 * [Pull Requests](https://github.com/GEOS-ESM/GEOSldas/wiki/Protocol-for-GEOSldas-pull-requests)
-* [Nightly Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Nightly-tests)
+* [Regression ("Nightly") Tests](https://github.com/GEOS-ESM/GEOSldas/wiki/LDAS-Regression-tests)
 * [Debugging Tools](https://github.com/GEOS-ESM/GEOSldas/wiki/Debugging-tools)
 * [Aggressive Optimization](https://github.com/GEOS-ESM/GEOSldas/wiki/Aggressive-optimization)
 * [v17.9.x Workarounds on Discover](https://github.com/GEOS-ESM/GEOSldas/wiki/Running-GEOSldas-v17.9.x-on-Discover)
